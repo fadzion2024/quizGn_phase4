@@ -1,0 +1,29 @@
+/* =====================================
+   variables.css – couleurs et mesures de la maquette QuizGN
+===================================== */
+:root {
+    /* Drapeau guinéen */
+    --rouge-gn: #ce1126;
+    --jaune-gn: #fcd116;
+    --vert-gn: #009460;
+
+    /* Interface */
+    --vert: #1d6b34;
+    --vert-fonce: #145026;
+    --vert-pale: #e6f3e8;
+    --rouge: #b3261e;
+    --rouge-pale: #fbe9e7;
+    --ocre: #c89b3c;
+    --creme: #fbf6ec;
+    --creme-fonce: #f3ead8;
+    --blanc: #ffffff;
+    --texte: #1f1f1f;
+    --texte-doux: #5c5a55;
+    --bordure: #e4dccb;
+
+    --rayon: 18px;
+    --rayon-petit: 12px;
+    --ombre: 0 4px 16px rgba(60, 40, 10, 0.08);
+    --police: "Nunito", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+    --largeur-max: 560px;
+}

@@ -1,0 +1,802 @@
+[
+  {
+    "id": "QGN-0041",
+    "niveau": "citoyen",
+    "domaine": "guinee",
+    "theme": "geographie",
+    "question": "Quelle région naturelle de la Guinée correspond au Fouta Djallon ?",
+    "choix": [
+      "La Moyenne-Guinée",
+      "La Basse-Guinée",
+      "La Haute-Guinée",
+      "La Guinée forestière"
+    ],
+    "bonneReponse": 0,
+    "indice": "C’est la région du milieu, en altitude.",
+    "commentaire": "Le Fouta Djallon correspond à la Moyenne-Guinée, zone de plateaux et de reliefs.",
+    "savaisTu": "Le climat y est plus frais que dans le reste du pays.",
+    "source": "Wikipédia « Moyenne-Guinée »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0042",
+    "niveau": "citoyen",
+    "domaine": "guinee",
+    "theme": "geographie",
+    "question": "Quelle région naturelle de la Guinée est liée aux vastes savanes du nord-est ?",
+    "choix": [
+      "La Basse-Guinée",
+      "La Moyenne-Guinée",
+      "La Haute-Guinée",
+      "La Guinée forestière"
+    ],
+    "bonneReponse": 2,
+    "indice": "Le fleuve Niger la traverse.",
+    "commentaire": "La Haute-Guinée est la région des savanes.",
+    "savaisTu": "La Guinée est organisée en quatre grandes régions naturelles.",
+    "source": "Wikipédia « Haute-Guinée »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0043",
+    "niveau": "citoyen",
+    "domaine": "guinee",
+    "theme": "histoire",
+    "question": "Lors du référendum du 28 septembre 1958, qu’ont choisi les électeurs guinéens ?",
+    "choix": [
+      "Le « oui » à la Communauté française",
+      "Le rattachement au Sénégal",
+      "Le « non » à la Communauté française, menant à l’indépendance",
+      "Le report du vote"
+    ],
+    "bonneReponse": 2,
+    "indice": "Ils ont dit non.",
+    "commentaire": "Le « non » a conduit à l’indépendance, proclamée le 2 octobre 1958.",
+    "savaisTu": "Le 28 septembre 1958 est une date clé de l’histoire guinéenne.",
+    "source": "Wikipédia « Référendum de 1958 en Guinée »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0044",
+    "niveau": "citoyen",
+    "domaine": "guinee",
+    "theme": "culture-et-patrimoine",
+    "question": "À quel grand ensemble culturel appartiennent les Malinkés ?",
+    "choix": [
+      "Le monde bantou",
+      "Le monde berbère",
+      "Le monde akan",
+      "Le monde mandingue"
+    ],
+    "bonneReponse": 3,
+    "indice": "C’est l’ensemble lié à l’ancien empire du Mali.",
+    "commentaire": "Les Malinkés font partie du monde mandingue.",
+    "savaisTu": "Le monde mandingue s’étend sur plusieurs pays d’Afrique de l’Ouest.",
+    "source": "Wikipédia « Mandingues »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0045",
+    "niveau": "citoyen",
+    "domaine": "guinee",
+    "theme": "geographie",
+    "question": "Quel pays voisin est situé au nord-est de la Guinée ?",
+    "choix": [
+      "Le Mali",
+      "Le Liberia",
+      "La Sierra Leone",
+      "La Guinée-Bissau"
+    ],
+    "bonneReponse": 0,
+    "indice": "Sa capitale est Bamako.",
+    "commentaire": "Le Mali partage une longue frontière avec la Guinée au nord-est.",
+    "savaisTu": "La Guinée partage ses frontières avec six pays.",
+    "source": "Wikipédia « Frontière entre la Guinée et le Mali »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0046",
+    "niveau": "citoyen",
+    "domaine": "guinee",
+    "theme": "geographie",
+    "question": "Comment s’appelle la presqu’île où se trouve le centre administratif de Conakry ?",
+    "choix": [
+      "Kaloum",
+      "Matoto",
+      "Ratoma",
+      "Dixinn"
+    ],
+    "bonneReponse": 0,
+    "indice": "C’est aussi le nom d’une commune de Conakry.",
+    "commentaire": "La presqu’île de Kaloum abrite les ministères et le port.",
+    "savaisTu": "Conakry s’est étendue de Kaloum vers l’intérieur des terres.",
+    "source": "Wikipédia « Kaloum »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0047",
+    "niveau": "citoyen",
+    "domaine": "guinee",
+    "theme": "histoire",
+    "question": "Quel dirigeant du PDG a conduit la Guinée à l’indépendance ?",
+    "choix": [
+      "Lansana Conté",
+      "Alpha Condé",
+      "Moussa Dadis Camara",
+      "Ahmed Sékou Touré"
+    ],
+    "bonneReponse": 3,
+    "indice": "Il devint le premier président du pays.",
+    "commentaire": "Ahmed Sékou Touré est la figure historique de l’indépendance.",
+    "savaisTu": "Il dirigeait le Parti démocratique de Guinée (PDG).",
+    "source": "Wikipédia « Ahmed Sékou Touré »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0048",
+    "niveau": "citoyen",
+    "domaine": "guinee",
+    "theme": "economie-et-institutions",
+    "question": "Selon la devise nationale, quelle valeur la couleur verte du drapeau représente-t-elle ?",
+    "choix": [
+      "La justice",
+      "La solidarité",
+      "Le travail",
+      "La paix"
+    ],
+    "bonneReponse": 1,
+    "indice": "C’est le troisième mot de la devise.",
+    "commentaire": "Rouge pour le travail, jaune pour la justice, vert pour la solidarité.",
+    "savaisTu": "La devise nationale est « Travail, Justice, Solidarité ».",
+    "source": "Wikipédia « Drapeau de la Guinée »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0049",
+    "niveau": "citoyen",
+    "domaine": "guinee",
+    "theme": "geographie",
+    "question": "Le Bafing, qui prend sa source en Guinée, est la principale branche de quel fleuve ?",
+    "choix": [
+      "Le Niger",
+      "La Volta",
+      "Le Sénégal",
+      "Le Congo"
+    ],
+    "bonneReponse": 2,
+    "indice": "Ce fleuve a donné son nom à un pays voisin.",
+    "commentaire": "Le Bafing naît au Fouta Djallon et forme le fleuve Sénégal.",
+    "savaisTu": "Le fleuve Sénégal marque la frontière entre le Sénégal et la Mauritanie.",
+    "source": "Wikipédia « Bafing »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0050",
+    "niveau": "citoyen",
+    "domaine": "guinee",
+    "theme": "economie-et-institutions",
+    "question": "Dans quelle ville se trouve l’université Gamal Abdel Nasser ?",
+    "choix": [
+      "Kankan",
+      "Conakry",
+      "Labé",
+      "N’Zérékoré"
+    ],
+    "bonneReponse": 1,
+    "indice": "C’est la ville où se trouvent la plupart des institutions.",
+    "commentaire": "L’université Gamal Abdel Nasser est la plus grande université publique du pays.",
+    "savaisTu": "Elle porte le nom d’un ancien président égyptien.",
+    "source": "Wikipédia « Université Gamal Abdel Nasser de Conakry »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0051",
+    "niveau": "citoyen",
+    "domaine": "guinee",
+    "theme": "geographie",
+    "question": "Pourquoi le Fouta Djallon est-il appelé le « château d’eau de l’Afrique de l’Ouest » ?",
+    "choix": [
+      "Il abrite le plus grand lac d’Afrique",
+      "De nombreux grands fleuves y prennent leur source",
+      "Il reçoit de la neige chaque année",
+      "Il possède les plus grands barrages d’Afrique"
+    ],
+    "bonneReponse": 1,
+    "indice": "Pense au Niger, au Sénégal et à la Gambie.",
+    "commentaire": "Le Niger, le Sénégal et la Gambie prennent leur source dans les hauteurs guinéennes.",
+    "savaisTu": "Ces fleuves alimentent l’agriculture et l’énergie de plusieurs pays.",
+    "source": "Wikipédia « Fouta-Djalon »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0052",
+    "niveau": "citoyen",
+    "domaine": "guinee",
+    "theme": "economie-et-institutions",
+    "question": "Quel grand gisement guinéen est l’un des plus riches au monde en minerai de fer ?",
+    "choix": [
+      "Simandou",
+      "Kamsar",
+      "Fria",
+      "Siguiri"
+    ],
+    "bonneReponse": 0,
+    "indice": "Il a donné son nom au programme de développement « 2040 ».",
+    "commentaire": "Simandou, en Guinée forestière, est un gisement de fer de classe mondiale.",
+    "savaisTu": "Kamsar est un port de bauxite, Fria une usine d’alumine, Siguiri une zone d’or.",
+    "source": "Wikipédia « Simandou »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0053",
+    "niveau": "citoyen",
+    "domaine": "guinee",
+    "theme": "geographie",
+    "question": "Quelle réserve naturelle de Guinée est inscrite au patrimoine mondial de l’UNESCO ?",
+    "choix": [
+      "Le parc du Niokolo-Koba",
+      "Le parc national de Taï",
+      "La réserve du mont Nimba",
+      "Le parc W"
+    ],
+    "bonneReponse": 2,
+    "indice": "Elle protège le point culminant du pays.",
+    "commentaire": "La réserve naturelle intégrale du mont Nimba est inscrite au patrimoine mondial.",
+    "savaisTu": "Le Niokolo-Koba est au Sénégal, Taï en Côte d’Ivoire, le parc W au Niger, Bénin et Burkina.",
+    "source": "UNESCO « Réserve naturelle intégrale du mont Nimba »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0054",
+    "niveau": "citoyen",
+    "domaine": "afrique",
+    "theme": "economie-et-institutions",
+    "question": "Que signifie le sigle CEDEAO ?",
+    "choix": [
+      "Conseil des États d’Afrique de l’Ouest",
+      "Commission économique des États africains",
+      "Communauté des eaux de l’Afrique de l’Ouest",
+      "Communauté économique des États de l’Afrique de l’Ouest"
+    ],
+    "bonneReponse": 3,
+    "indice": "Le premier mot est « Communauté ».",
+    "commentaire": "La CEDEAO est une organisation régionale créée en 1975.",
+    "savaisTu": "Son siège se trouve à Abuja, au Nigeria.",
+    "source": "Site officiel de la CEDEAO",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0055",
+    "niveau": "citoyen",
+    "domaine": "afrique",
+    "theme": "histoire",
+    "question": "Quel Guinéen fut le premier secrétaire général de l’Organisation de l’unité africaine (OUA) ?",
+    "choix": [
+      "Kwame Nkrumah",
+      "Diallo Telli",
+      "Modibo Keïta",
+      "Julius Nyerere"
+    ],
+    "bonneReponse": 1,
+    "indice": "C’était un diplomate originaire du Fouta.",
+    "commentaire": "Diallo Telli a dirigé l’OUA de 1964 à 1972.",
+    "savaisTu": "Il est mort au camp Boiro en 1977.",
+    "source": "Wikipédia « Diallo Telli »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0056",
+    "niveau": "citoyen",
+    "domaine": "guinee",
+    "theme": "histoire",
+    "question": "Quel changement politique majeur la Constitution de 1990 a-t-elle permis ?",
+    "choix": [
+      "Le passage au multipartisme",
+      "La création de la fonction de Premier ministre",
+      "L’adoption du franc CFA",
+      "L’union avec le Mali"
+    ],
+    "bonneReponse": 0,
+    "indice": "Plusieurs partis peuvent désormais exister.",
+    "commentaire": "La Loi fondamentale de 1990 a ouvert la voie au pluralisme politique.",
+    "savaisTu": "Les premières élections législatives pluralistes ont eu lieu en 1995.",
+    "source": "Wikipédia « Constitution guinéenne de 1990 »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0057",
+    "niveau": "citoyen",
+    "domaine": "guinee",
+    "theme": "culture-et-patrimoine",
+    "question": "Qu’est-ce que le Sosso-Bala, inscrit au patrimoine immatériel de l’UNESCO ?",
+    "choix": [
+      "Un masque de Guinée forestière",
+      "Une danse du Fouta Djallon",
+      "Un balafon sacré conservé à Niagassola",
+      "Un tambour royal du Ghana"
+    ],
+    "bonneReponse": 2,
+    "indice": "Son nom contient le mot « bala ».",
+    "commentaire": "Le Sosso-Bala est un balafon sacré gardé par la famille Kouyaté à Niagassola.",
+    "savaisTu": "La tradition l’attribue au roi Soumaoro Kanté.",
+    "source": "UNESCO « Espace culturel du Sosso-Bala »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0058",
+    "niveau": "citoyen",
+    "domaine": "guinee",
+    "theme": "economie-et-institutions",
+    "question": "Autour de combien de piliers stratégiques le programme Simandou 2040 s’articule-t-il ?",
+    "choix": [
+      "3",
+      "7",
+      "5",
+      "14"
+    ],
+    "bonneReponse": 2,
+    "indice": "Autant que de doigts sur une main.",
+    "commentaire": "Le programme repose sur cinq piliers stratégiques.",
+    "savaisTu": "Une étude préparatoire avait identifié quatorze secteurs prioritaires.",
+    "source": "Communiqué officiel « Loi Plan Simandou 2040 » (infochrono.org, mars 2026)",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0059",
+    "niveau": "citoyen",
+    "domaine": "guinee",
+    "theme": "culture-et-patrimoine",
+    "question": "Quel fait a marqué la 20e édition du Festival national des arts et de la culture (FENAC), en 2025 ?",
+    "choix": [
+      "Elle a été annulée dans tout le pays",
+      "Elle s’est tenue uniquement en ligne",
+      "Elle a été réservée aux artistes étrangers",
+      "Elle s’est tenue à Koundara, première édition hors de Conakry"
+    ],
+    "bonneReponse": 3,
+    "indice": "Une ville du Badiar l’a accueillie.",
+    "commentaire": "Le FENAC 2025 s’est tenu à Koundara du 5 au 7 décembre.",
+    "savaisTu": "Les compétitions comprenaient la danse, la musique, les percussions, les contes et le théâtre.",
+    "source": "Guinéenews, octobre 2025",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0060",
+    "niveau": "citoyen",
+    "domaine": "guinee",
+    "theme": "histoire",
+    "question": "Qui fut le premier Premier ministre de la République de Guinée ?",
+    "choix": [
+      "Lansana Conté",
+      "Louis Lansana Beavogui",
+      "Ahmed Sékou Touré",
+      "Cellou Dalein Diallo"
+    ],
+    "bonneReponse": 1,
+    "indice": "Il fut nommé en 1972.",
+    "commentaire": "Louis Lansana Beavogui fut Premier ministre de 1972 à 1984.",
+    "savaisTu": "Le poste de Premier ministre a été créé en 1972.",
+    "source": "Wikipédia « Louis Lansana Beavogui »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0061",
+    "niveau": "citoyen",
+    "domaine": "guinee",
+    "theme": "histoire",
+    "question": "Qui fut la première femme membre du gouvernement guinéen ?",
+    "choix": [
+      "Jeanne Martin Cissé",
+      "Hadja Mafory Bangoura",
+      "Makalé Camara",
+      "Loffo Camara"
+    ],
+    "bonneReponse": 3,
+    "indice": "Elle était originaire de Macenta.",
+    "commentaire": "Loffo Camara fut secrétaire d’État aux Affaires sociales de 1961 à 1968.",
+    "savaisTu": "Jeanne Martin Cissé devint ministre plus tard, en 1976.",
+    "source": "Wikipédia « Loffo Camara »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0062",
+    "niveau": "citoyen",
+    "domaine": "guinee",
+    "theme": "histoire",
+    "question": "Quel militaire a pris le pouvoir en avril 1984, après la mort de Sékou Touré ?",
+    "choix": [
+      "Lansana Conté",
+      "Alpha Condé",
+      "Moussa Dadis Camara",
+      "Sékouba Konaté"
+    ],
+    "bonneReponse": 0,
+    "indice": "Il a dirigé le pays jusqu’en 2008.",
+    "commentaire": "Lansana Conté a pris le pouvoir le 3 avril 1984.",
+    "savaisTu": "Il est resté au pouvoir jusqu’à sa mort, en décembre 2008.",
+    "source": "Wikipédia « Lansana Conté »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0063",
+    "niveau": "citoyen",
+    "domaine": "guinee",
+    "theme": "histoire",
+    "question": "En quelle année Alpha Condé a-t-il été élu président pour la première fois ?",
+    "choix": [
+      "2001",
+      "2005",
+      "2010",
+      "2015"
+    ],
+    "bonneReponse": 2,
+    "indice": "C’était la première élection présidentielle pluraliste jugée libre.",
+    "commentaire": "Alpha Condé a remporté l’élection présidentielle de 2010.",
+    "savaisTu": "Il a été réélu en 2015 et 2020, puis renversé en 2021.",
+    "source": "Wikipédia « Alpha Condé »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0064",
+    "niveau": "citoyen",
+    "domaine": "guinee",
+    "theme": "histoire",
+    "question": "Quel parti, dirigé par Sékou Touré, fut le parti unique de la Première République ?",
+    "choix": [
+      "Le Parti démocratique de Guinée (PDG)",
+      "Le Rassemblement du peuple de Guinée (RPG)",
+      "L’Union des forces démocratiques de Guinée (UFDG)",
+      "Le Parti de l’unité et du progrès (PUP)"
+    ],
+    "bonneReponse": 0,
+    "indice": "Son sigle est PDG.",
+    "commentaire": "Le PDG a dirigé seul le pays de 1958 à 1984.",
+    "savaisTu": "Le PDG était la section guinéenne du Rassemblement démocratique africain (RDA).",
+    "source": "Wikipédia « Parti démocratique de Guinée »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0065",
+    "niveau": "citoyen",
+    "domaine": "guinee",
+    "theme": "culture-et-patrimoine",
+    "question": "Quel écrivain guinéen a reçu le prix Renaudot en 2013 ?",
+    "choix": [
+      "Camara Laye",
+      "Williams Sassine",
+      "Tierno Monénembo",
+      "Djibril Tamsir Niane"
+    ],
+    "bonneReponse": 2,
+    "indice": "Son roman primé s’intitule « Le Terroriste noir ».",
+    "commentaire": "Tierno Monénembo a reçu le Renaudot 2013 pour « Le Terroriste noir ».",
+    "savaisTu": "Il est né à Porédaka, au Fouta Djallon.",
+    "source": "Wikipédia « Tierno Monénembo »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0066",
+    "niveau": "citoyen",
+    "domaine": "guinee",
+    "theme": "culture-et-patrimoine",
+    "question": "Quel historien guinéen a publié « Soundjata ou l’épopée mandingue » en 1960 ?",
+    "choix": [
+      "Camara Laye",
+      "Djibril Tamsir Niane",
+      "Tierno Monénembo",
+      "Cheikh Anta Diop"
+    ],
+    "bonneReponse": 1,
+    "indice": "Il a recueilli le récit auprès d’un griot.",
+    "commentaire": "Djibril Tamsir Niane a transcrit l’épopée de Soundiata Keïta.",
+    "savaisTu": "Ce livre a fait connaître l’épopée mandingue dans le monde entier.",
+    "source": "Wikipédia « Djibril Tamsir Niane »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0067",
+    "niveau": "citoyen",
+    "domaine": "guinee",
+    "theme": "culture-et-patrimoine",
+    "question": "Quel célèbre orchestre guinéen a été fondé en 1961 à Beyla ?",
+    "choix": [
+      "L’Orchestra Baobab",
+      "Le Super Rail Band",
+      "L’OK Jazz",
+      "Le Bembeya Jazz National"
+    ],
+    "bonneReponse": 3,
+    "indice": "Son nom vient d’une rivière de Guinée forestière.",
+    "commentaire": "Le Bembeya Jazz est l’un des orchestres les plus célèbres d’Afrique.",
+    "savaisTu": "L’Orchestra Baobab est sénégalais, le Rail Band malien, l’OK Jazz congolais.",
+    "source": "Wikipédia « Bembeya Jazz National »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0068",
+    "niveau": "citoyen",
+    "domaine": "guinee",
+    "theme": "economie-et-institutions",
+    "question": "Quelle ville guinéenne est connue pour l’exploitation de l’or ?",
+    "choix": [
+      "Boké",
+      "Fria",
+      "Siguiri",
+      "Kamsar"
+    ],
+    "bonneReponse": 2,
+    "indice": "Elle se trouve en Haute-Guinée.",
+    "commentaire": "La région de Siguiri est le grand centre aurifère du pays.",
+    "savaisTu": "L’or y est exploité par des mines industrielles et par l’orpaillage traditionnel.",
+    "source": "Wikipédia « Siguiri »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0069",
+    "niveau": "citoyen",
+    "domaine": "guinee",
+    "theme": "economie-et-institutions",
+    "question": "Quelle ville abrite une usine qui transforme la bauxite en alumine depuis 1960 ?",
+    "choix": [
+      "Siguiri",
+      "Labé",
+      "Fria",
+      "Faranah"
+    ],
+    "bonneReponse": 2,
+    "indice": "Elle se trouve en Basse-Guinée.",
+    "commentaire": "L’usine de Fria transforme la bauxite en alumine depuis 1960.",
+    "savaisTu": "L’alumine est l’étape entre la bauxite et l’aluminium.",
+    "source": "Wikipédia « Fria »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0070",
+    "niveau": "citoyen",
+    "domaine": "guinee",
+    "theme": "histoire",
+    "question": "Quel empire Samory Touré a-t-il fondé ?",
+    "choix": [
+      "L’empire du Mali",
+      "L’empire songhaï",
+      "L’empire du Ghana",
+      "L’empire du Wassoulou"
+    ],
+    "bonneReponse": 3,
+    "indice": "Son nom désigne une région entre la Guinée et le Mali.",
+    "commentaire": "Samory Touré a fondé l’empire du Wassoulou dans la seconde moitié du XIXe siècle.",
+    "savaisTu": "Il a été capturé par les Français en 1898.",
+    "source": "Wikipédia « Empire wassoulou »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0071",
+    "niveau": "citoyen",
+    "domaine": "guinee",
+    "theme": "histoire",
+    "question": "Quelle ville fut la capitale de l’État théocratique du Fouta-Djallon ?",
+    "choix": [
+      "Labé",
+      "Kankan",
+      "Kouroussa",
+      "Timbo"
+    ],
+    "bonneReponse": 3,
+    "indice": "C’est une ville proche de Mamou.",
+    "commentaire": "Timbo était la capitale de l’imamat du Fouta-Djallon, fondé au XVIIIe siècle.",
+    "savaisTu": "L’almamy y résidait, tandis que Labé était une grande province.",
+    "source": "Wikipédia « Imamat du Fouta-Djallon »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0072",
+    "niveau": "citoyen",
+    "domaine": "guinee",
+    "theme": "geographie",
+    "question": "Quel fleuve traverse les villes de Kouroussa et de Siguiri ?",
+    "choix": [
+      "Le Niger",
+      "Le Sénégal",
+      "La Gambie",
+      "Le Konkouré"
+    ],
+    "bonneReponse": 0,
+    "indice": "C’est le grand fleuve qui naît en Guinée.",
+    "commentaire": "Le Niger traverse la Haute-Guinée avant d’entrer au Mali.",
+    "savaisTu": "Le Niger est le troisième plus long fleuve d’Afrique.",
+    "source": "Wikipédia « Niger (fleuve) »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0073",
+    "niveau": "citoyen",
+    "domaine": "afrique",
+    "theme": "geographie",
+    "question": "Quelle est la capitale du Mali, pays voisin de la Guinée ?",
+    "choix": [
+      "Dakar",
+      "Freetown",
+      "Monrovia",
+      "Bamako"
+    ],
+    "bonneReponse": 3,
+    "indice": "Elle est traversée par le fleuve Niger.",
+    "commentaire": "Bamako est la capitale du Mali.",
+    "savaisTu": "Dakar, Freetown et Monrovia sont les capitales du Sénégal, de la Sierra Leone et du Liberia.",
+    "source": "Wikipédia « Bamako »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0074",
+    "niveau": "citoyen",
+    "domaine": "afrique",
+    "theme": "geographie",
+    "question": "Quelle est la capitale de la Sierra Leone ?",
+    "choix": [
+      "Freetown",
+      "Monrovia",
+      "Bissau",
+      "Banjul"
+    ],
+    "bonneReponse": 0,
+    "indice": "Son nom signifie « ville libre ».",
+    "commentaire": "Freetown est la capitale de la Sierra Leone.",
+    "savaisTu": "Freetown a été fondée à la fin du XVIIIe siècle par d’anciens esclaves libérés.",
+    "source": "Wikipédia « Freetown »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0075",
+    "niveau": "citoyen",
+    "domaine": "afrique",
+    "theme": "geographie",
+    "question": "Quelle est la capitale du Sénégal ?",
+    "choix": [
+      "Dakar",
+      "Saint-Louis",
+      "Thiès",
+      "Abidjan"
+    ],
+    "bonneReponse": 0,
+    "indice": "Elle se trouve sur la presqu’île du Cap-Vert.",
+    "commentaire": "Dakar est la capitale du Sénégal.",
+    "savaisTu": "Saint-Louis fut la capitale du Sénégal colonial.",
+    "source": "Wikipédia « Dakar »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0076",
+    "niveau": "citoyen",
+    "domaine": "afrique",
+    "theme": "geographie",
+    "question": "Où se jette le fleuve Niger ?",
+    "choix": [
+      "Dans la mer Méditerranée",
+      "Dans l’océan Indien",
+      "Dans le lac Tchad",
+      "Dans le golfe de Guinée"
+    ],
+    "bonneReponse": 3,
+    "indice": "Il traverse le Nigeria avant d’atteindre la mer.",
+    "commentaire": "Le Niger se jette dans le golfe de Guinée par un vaste delta au Nigeria.",
+    "savaisTu": "Le golfe de Guinée porte le même nom que notre pays.",
+    "source": "Wikipédia « Niger (fleuve) »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0077",
+    "niveau": "citoyen",
+    "domaine": "afrique",
+    "theme": "histoire",
+    "question": "Quel empire médiéval fut fondé par Soundiata Keïta ?",
+    "choix": [
+      "L’empire du Ghana",
+      "L’empire du Mali",
+      "L’empire songhaï",
+      "L’empire du Kanem"
+    ],
+    "bonneReponse": 1,
+    "indice": "Il porte le nom d’un pays actuel voisin.",
+    "commentaire": "Soundiata Keïta a fondé l’empire du Mali au XIIIe siècle.",
+    "savaisTu": "Une partie de la Haute-Guinée faisait partie de cet empire.",
+    "source": "Wikipédia « Empire du Mali »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0078",
+    "niveau": "citoyen",
+    "domaine": "afrique",
+    "theme": "histoire",
+    "question": "Quelle bataille vit la victoire de Soundiata Keïta sur Soumaoro Kanté, vers 1235 ?",
+    "choix": [
+      "La bataille d’Adoua",
+      "La bataille de Kirina",
+      "La bataille de Tondibi",
+      "La bataille d’Isandlwana"
+    ],
+    "bonneReponse": 1,
+    "indice": "Elle porte le nom d’un village du Mali actuel.",
+    "commentaire": "La victoire de Kirina marque la naissance de l’empire du Mali.",
+    "savaisTu": "Elle est racontée dans l’épopée de Soundiata transmise par les griots.",
+    "source": "Wikipédia « Bataille de Kirina »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0079",
+    "niveau": "citoyen",
+    "domaine": "afrique",
+    "theme": "geographie",
+    "question": "Quel est le pays le plus peuplé d’Afrique ?",
+    "choix": [
+      "L’Éthiopie",
+      "Le Nigeria",
+      "L’Égypte",
+      "La République démocratique du Congo"
+    ],
+    "bonneReponse": 1,
+    "indice": "C’est un pays anglophone d’Afrique de l’Ouest.",
+    "commentaire": "Le Nigeria compte plus de 200 millions d’habitants.",
+    "savaisTu": "Lagos, au Nigeria, est l’une des plus grandes villes d’Afrique.",
+    "source": "Nations unies, World Population Prospects",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0080",
+    "niveau": "citoyen",
+    "domaine": "afrique",
+    "theme": "geographie",
+    "question": "Quel est le plus long fleuve d’Afrique ?",
+    "choix": [
+      "Le Congo",
+      "Le Nil",
+      "Le Niger",
+      "Le Zambèze"
+    ],
+    "bonneReponse": 1,
+    "indice": "Il traverse l’Égypte.",
+    "commentaire": "Le Nil mesure environ 6 650 km.",
+    "savaisTu": "Le Nil est formé du Nil Blanc et du Nil Bleu, qui se rejoignent à Khartoum.",
+    "source": "Wikipédia « Nil »",
+    "statut": "a-valider",
+    "valideePar": ""
+  }
+]

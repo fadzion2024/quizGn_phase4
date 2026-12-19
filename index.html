@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1d6b34">
+    <title>QuizGN – Deviens Sage de la Cité</title>
+    <!-- Ordre de chargement : reset, variables, thème -->
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/theme.css">
+    <script type="module" src="js/main.js"></script>
+</head>
+<body>
+    <div id="bandeauTest" class="bandeau-test cache" role="note"></div>
+
+    <main id="application">
+
+        <!-- ===== ÉCRAN 1 : ACCUEIL ===== -->
+        <section id="ecranAccueil" class="ecran carte-ecran" aria-labelledby="titreAccueil">
+            <div class="motif" aria-hidden="true"></div>
+
+            <h1 id="titreAccueil" class="visuellement-cache">QuizGN – Deviens Sage de la Cité</h1>
+            <img class="logo-accueil" src="assets/images/logo.jpeg" alt="QuizGN – Deviens Sage de la Cité">
+
+            <ul class="piliers">
+                <li>
+                    <span class="pastille pastille-rouge" aria-hidden="true">📖</span>
+                    <strong>Apprends</strong>
+                    <span>Découvre l'histoire, la culture et les trésors de la Guinée.</span>
+                </li>
+                <li>
+                    <span class="pastille pastille-jaune" aria-hidden="true">🏆</span>
+                    <strong>Progresse</strong>
+                    <span>Monte en niveau et deviens Sage de la Cité.</span>
+                </li>
+                <li>
+                    <span class="pastille pastille-verte" aria-hidden="true">🎯</span>
+                    <strong class="texte-vert">Relève le défi</strong>
+                    <span>Réponds aux quiz et garde tes cauris.</span>
+                </li>
+            </ul>
+
+            <button id="btnCommencer" class="bouton-principal" type="button">
+                Commencer l'aventure <span class="rond-fleche" aria-hidden="true">→</span>
+            </button>
+            <p id="messageAccueil" class="message-accueil cache" role="status"></p>
+
+            <p class="mention-locale">🛡️ Des quiz 100 % locaux, pour valoriser la Guinée.</p>
+            <div class="motif" aria-hidden="true"></div>
+        </section>
+
+        <!-- ===== ÉCRAN 2 : PRÉNOM ===== -->
+        <section id="ecranPrenom" class="ecran carte-ecran cache" aria-labelledby="titrePrenom">
+            <div class="motif" aria-hidden="true"></div>
+            <form id="formPrenom" class="form-prenom" novalidate>
+                <h2 id="titrePrenom">Comment t'appelles-tu ?</h2>
+                <p class="texte-doux">Ton prénom s'affichera sur ton tableau de bord. Il reste sur ton téléphone.</p>
+                <label for="champPrenom" class="visuellement-cache">Prénom</label>
+                <input id="champPrenom" name="prenom" type="text" maxlength="20" autocomplete="given-name" placeholder="Fatoumata">
+                <p id="erreurPrenom" class="message-erreur cache" role="alert"></p>
+                <button class="bouton-principal" type="submit">C'est parti <span class="rond-fleche" aria-hidden="true">→</span></button>
+            </form>
+            <div class="motif" aria-hidden="true"></div>
+        </section>
+
+        <!-- ===== ÉCRAN 3 : TABLEAU DE BORD ===== -->
+        <section id="ecranTableau" class="ecran cache" aria-labelledby="titreTableau">
+            <header class="bandeau-drapeau">
+                <div>
+                    <h2 id="titreTableau" class="logo-texte">Quiz<span>Gn</span></h2>
+                    <p>Deviens Sage de la Cité</p>
+                </div>
+                <span class="badge-record" title="Meilleur score">⭐ <span id="tbRecordBadge">0</span></span>
+            </header>
+
+            <div class="carte carte-profil">
+                <div id="tbAvatar" class="avatar" aria-hidden="true">?</div>
+                <div class="profil-infos">
+                    <p id="tbPrenom" class="profil-prenom"></p>
+                    <p id="tbNiveau" class="profil-niveau"></p>
+                    <div class="barre"><div id="tbBarre" class="barre-remplie"></div></div>
+                    <p id="tbBarreTexte" class="texte-petit"></p>
+                </div>
+                <div class="profil-record">
+                    <span class="texte-petit">Meilleur résultat</span>
+                    <strong id="tbRecord">0<small>/20</small></strong>
+                </div>
+            </div>
+
+            <h3 class="titre-section">Parcours de progression</h3>
+            <ol id="tbParcours" class="parcours"></ol>
+
+            <button id="btnJouer" class="bouton-jouer" type="button">
+                <span class="rond-lecture" aria-hidden="true">▶</span>
+                <span><strong>Jouer au quiz</strong><small>Teste tes connaissances</small></span>
+            </button>
+        </section>
+
+        <!-- ===== ÉCRAN 4 : PROFIL ===== -->
+        <section id="ecranProfil" class="ecran cache" aria-labelledby="titreProfil">
+            <div class="carte">
+                <h2 id="titreProfil">Profil</h2>
+                <form id="formModifierPrenom" class="form-prenom" novalidate>
+                    <label for="champModifierPrenom">Prénom</label>
+                    <input id="champModifierPrenom" type="text" maxlength="20" autocomplete="given-name">
+                    <p id="erreurModifierPrenom" class="message-erreur cache" role="alert"></p>
+                    <button class="bouton-secondaire" type="submit">Enregistrer</button>
+                </form>
+                <p id="confirmationProfil" class="message-succes cache" role="status"></p>
+
+                <h3 class="titre-section">Son</h3>
+                <button id="btnSonProfil" class="bouton-secondaire" type="button" aria-pressed="false">🔊 Son</button>
+
+                <h3 class="titre-section">Recommencer</h3>
+                <p class="texte-doux">Efface ton prénom et ton meilleur résultat sur ce téléphone.</p>
+                <button id="btnEffacer" class="bouton-danger" type="button">Effacer ma progression</button>
+            </div>
+        </section>
+
+        <!-- ===== ÉCRAN 5 : PARTIE ===== -->
+        <section id="ecranQuiz" class="ecran cache" aria-label="Partie en cours">
+            <div class="barre-partie">
+                <button id="btnQuitter" class="bouton-lien" type="button">← Quitter</button>
+                <div id="zoneCauris" class="zone-cauris" aria-label="Cauris restants"></div>
+                <button id="btnSon" class="bouton-son" type="button" aria-pressed="false">🔊</button>
+            </div>
+            <div id="confirmationQuitter" class="confirmation cache" role="alertdialog" aria-label="Quitter la partie">
+                <p>Quitter la partie ? Ton score ne sera pas compté.</p>
+                <div class="rangee-boutons">
+                    <button id="btnQuitterOui" class="bouton-danger" type="button">Quitter</button>
+                    <button id="btnQuitterNon" class="bouton-secondaire" type="button">Continuer</button>
+                </div>
+            </div>
+
+            <div class="infos-partie">
+                <span>⭐ Score : <strong id="scoreActuel">0</strong></span>
+                <span>🌱 <strong id="niveauActuel">Curieux</strong></span>
+            </div>
+            <div class="barre"><div id="barreProgression" class="barre-remplie"></div></div>
+            <p id="pourcentageProgression" class="texte-petit texte-droite">0 %</p>
+
+            <div id="zoneQuestion" class="carte carte-question">
+                <p id="numeroQuestion" class="numero-question"></p>
+                <h2 id="texteQuestion" class="texte-question"></h2>
+                <div id="listeChoix" class="liste-choix"></div>
+                <p id="feedback" class="message-erreur cache" role="alert"></p>
+                <button id="btnValider" class="bouton-principal" type="button">Valider</button>
+            </div>
+
+            <div id="ecranFin" class="cache"></div>
+        </section>
+    </main>
+
+    <!-- ===== BARRE DE NAVIGATION (tableau de bord et profil) ===== -->
+    <nav id="navigation" class="navigation cache" aria-label="Navigation principale">
+        <button id="navAccueil" type="button" class="actif"><span aria-hidden="true">🏠</span>Accueil</button>
+        <button id="navProfil" type="button"><span aria-hidden="true">👤</span>Profil</button>
+    </nav>
+
+    <!-- ===== FENÊTRE DE CORRECTION ===== -->
+    <div id="modaleReponse" class="fond-modale cache">
+        <div class="modale" role="dialog" aria-modal="true" aria-labelledby="modaleTitre">
+            <button id="modaleFermer" class="bouton-fermer" type="button" aria-label="Fermer">✕</button>
+            <div id="modaleIcone" class="icone-resultat" aria-hidden="true"></div>
+            <h2 id="modaleTitre"></h2>
+            <p id="modaleSousTitre" class="texte-doux"></p>
+            <div id="modaleBonneReponse" class="encart-bonne-reponse cache">
+                <span class="etiquette">La bonne réponse était :</span>
+                <p><strong id="modaleLettre"></strong> <span id="modaleTexteReponse"></span></p>
+            </div>
+            <div class="encart-savais">
+                <p id="modaleCommentaire"></p>
+                <p id="modaleSavais" class="savais"><strong>💡 Le savais-tu ?</strong> <span></span></p>
+            </div>
+            <div class="encart-gains">
+                <div><strong id="modalePoints"></strong><span>Score</span></div>
+                <div><strong id="modaleCauris"></strong><span>Cauris restants</span></div>
+            </div>
+            <button id="modaleSuivant" class="bouton-principal" type="button"></button>
+            <a id="modaleSignaler" class="lien-signaler" target="_blank" rel="noopener">⚠️ Signaler une erreur</a>
+        </div>
+    </div>
+
+    <footer class="pied">
+        <p>© 2026 QuizGN – VOZ Prestations FDM</p>
+    </footer>
+</body>
+</html>

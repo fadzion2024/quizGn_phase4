@@ -1,0 +1,802 @@
+[
+  {
+    "id": "QGN-0121",
+    "niveau": "historien",
+    "domaine": "guinee",
+    "theme": "histoire",
+    "question": "Quel camp de Conakry est devenu le symbole de la répression sous la Première République ?",
+    "choix": [
+      "Le camp Alpha Yaya",
+      "Le camp Samory",
+      "Le camp Makambo",
+      "Le camp Boiro"
+    ],
+    "bonneReponse": 3,
+    "indice": "Il porte le nom d’un policier.",
+    "commentaire": "Des milliers de personnes y furent emprisonnées et beaucoup y moururent.",
+    "savaisTu": "Diallo Telli y mourut en 1977.",
+    "source": "Wikipédia « Camp Boiro »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0122",
+    "niveau": "historien",
+    "domaine": "guinee",
+    "theme": "histoire",
+    "question": "En quelle année Samory Touré fut-il capturé par les Français ?",
+    "choix": [
+      "1898",
+      "1885",
+      "1904",
+      "1912"
+    ],
+    "bonneReponse": 0,
+    "indice": "C’est à la toute fin du XIXe siècle.",
+    "commentaire": "Samory Touré fut capturé en septembre 1898.",
+    "savaisTu": "Il fut déporté au Gabon, où il mourut en 1900.",
+    "source": "Wikipédia « Samory Touré »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0123",
+    "niveau": "historien",
+    "domaine": "guinee",
+    "theme": "histoire",
+    "question": "Quel chef du Labé, figure de la résistance, est mort en exil en 1912 ?",
+    "choix": [
+      "Alfa Yaya Diallo",
+      "Samory Touré",
+      "Bokar Biro",
+      "Dinah Salifou"
+    ],
+    "bonneReponse": 0,
+    "indice": "L’hymne national s’inspire d’un chant à sa gloire.",
+    "commentaire": "Alfa Yaya Diallo fut arrêté par les Français et mourut en exil en Mauritanie.",
+    "savaisTu": "Ses restes ont été rapatriés à Conakry.",
+    "source": "Wikipédia « Alfa Yaya Diallo »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0124",
+    "niveau": "historien",
+    "domaine": "guinee",
+    "theme": "histoire",
+    "question": "Quel almamy du Fouta-Djallon fut tué à la bataille de Porédaka en 1896 ?",
+    "choix": [
+      "Alfa Yaya Diallo",
+      "Samory Touré",
+      "Bokar Biro",
+      "Karamoko Alfa"
+    ],
+    "bonneReponse": 2,
+    "indice": "Son nom commence par B.",
+    "commentaire": "La défaite de Porédaka marque la fin de l’indépendance du Fouta-Djallon.",
+    "savaisTu": "Porédaka est aussi le village natal de l’écrivain Tierno Monénembo.",
+    "source": "Wikipédia « Bataille de Porédaka »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0125",
+    "niveau": "historien",
+    "domaine": "guinee",
+    "theme": "histoire",
+    "question": "Quel roi des Nalous, de la région de Boké, est connu pour ses relations avec la France au XIXe siècle ?",
+    "choix": [
+      "Bokar Biro",
+      "Alfa Yaya Diallo",
+      "Samory Touré",
+      "Dinah Salifou"
+    ],
+    "bonneReponse": 3,
+    "indice": "Il s’est rendu à Paris pour l’Exposition universelle de 1889.",
+    "commentaire": "Dinah Salifou régnait sur le pays nalou, sur le Rio Nunez.",
+    "savaisTu": "Il fut ensuite exilé par l’administration coloniale.",
+    "source": "Wikipédia « Dinah Salifou »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0126",
+    "niveau": "historien",
+    "domaine": "guinee",
+    "theme": "histoire",
+    "question": "Quel pays a mené l’attaque de Conakry du 22 novembre 1970 ?",
+    "choix": [
+      "Le Portugal",
+      "La France",
+      "Le Sénégal",
+      "Le Royaume-Uni"
+    ],
+    "bonneReponse": 0,
+    "indice": "Il colonisait alors la Guinée-Bissau voisine.",
+    "commentaire": "L’opération portugaise « Mar Verde » visait le PAIGC et le régime de Sékou Touré.",
+    "savaisTu": "L’attaque a échoué mais a été suivie d’une vague de répression.",
+    "source": "Wikipédia « Opération Mar Verde »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0127",
+    "niveau": "historien",
+    "domaine": "guinee",
+    "theme": "economie-et-institutions",
+    "question": "En quelle année la Guinée a-t-elle quitté la zone franc en créant sa propre monnaie ?",
+    "choix": [
+      "1958",
+      "1963",
+      "1960",
+      "1972"
+    ],
+    "bonneReponse": 2,
+    "indice": "Deux ans après l’indépendance.",
+    "commentaire": "Le franc guinéen a été créé le 1er mars 1960.",
+    "savaisTu": "La Guinée a ensuite utilisé le syli de 1972 à 1985.",
+    "source": "Wikipédia « Franc guinéen »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0128",
+    "niveau": "historien",
+    "domaine": "guinee",
+    "theme": "histoire",
+    "question": "Quelle Guinéenne fut la première femme à présider le Conseil de sécurité de l’ONU, en 1972 ?",
+    "choix": [
+      "Loffo Camara",
+      "Hadja Mafory Bangoura",
+      "Makalé Camara",
+      "Jeanne Martin Cissé"
+    ],
+    "bonneReponse": 3,
+    "indice": "Elle était ambassadrice auprès des Nations unies.",
+    "commentaire": "Jeanne Martin Cissé a présidé le Conseil de sécurité en 1972.",
+    "savaisTu": "Elle devint ensuite ministre des Affaires sociales.",
+    "source": "Wikipédia « Jeanne Martin Cissé »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0129",
+    "niveau": "historien",
+    "domaine": "guinee",
+    "theme": "histoire",
+    "question": "Avec quel pays la Guinée forma-t-elle une union politique en 1958, rejointe ensuite par le Mali ?",
+    "choix": [
+      "Le Sénégal",
+      "Le Ghana",
+      "La Côte d’Ivoire",
+      "Le Liberia"
+    ],
+    "bonneReponse": 1,
+    "indice": "Il était dirigé par Kwame Nkrumah.",
+    "commentaire": "L’Union Ghana-Guinée fut créée fin 1958, puis élargie au Mali.",
+    "savaisTu": "Le Ghana avait accordé un prêt à la Guinée juste après son indépendance.",
+    "source": "Wikipédia « Union des États africains »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0130",
+    "niveau": "historien",
+    "domaine": "guinee",
+    "theme": "histoire",
+    "question": "Dans quelle ville le leader indépendantiste Amílcar Cabral fut-il assassiné en 1973 ?",
+    "choix": [
+      "Conakry",
+      "Bissau",
+      "Praia",
+      "Dakar"
+    ],
+    "bonneReponse": 0,
+    "indice": "Son mouvement y avait sa base arrière.",
+    "commentaire": "Amílcar Cabral, chef du PAIGC, fut assassiné à Conakry en janvier 1973.",
+    "savaisTu": "La Guinée-Bissau a proclamé son indépendance la même année.",
+    "source": "Wikipédia « Amílcar Cabral »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0131",
+    "niveau": "historien",
+    "domaine": "afrique",
+    "theme": "histoire",
+    "question": "Quelle conférence de 1884-1885 a organisé le partage de l’Afrique entre puissances européennes ?",
+    "choix": [
+      "La conférence de Bandung",
+      "Le congrès de Vienne",
+      "La conférence de Berlin",
+      "La conférence de Brazzaville"
+    ],
+    "bonneReponse": 2,
+    "indice": "Elle s’est tenue en Allemagne.",
+    "commentaire": "La conférence de Berlin a fixé les règles de la colonisation de l’Afrique.",
+    "savaisTu": "Aucun Africain n’y était invité.",
+    "source": "Wikipédia « Conférence de Berlin »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0132",
+    "niveau": "historien",
+    "domaine": "afrique",
+    "theme": "histoire",
+    "question": "En quelle année l’Organisation de l’unité africaine (OUA) a-t-elle été fondée ?",
+    "choix": [
+      "1957",
+      "1963",
+      "1975",
+      "2002"
+    ],
+    "bonneReponse": 1,
+    "indice": "C’était au début des années 1960.",
+    "commentaire": "L’OUA a été fondée le 25 mai 1963 à Addis-Abeba.",
+    "savaisTu": "Le 25 mai est célébré chaque année comme Journée de l’Afrique.",
+    "source": "Union africaine, site officiel",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0133",
+    "niveau": "historien",
+    "domaine": "afrique",
+    "theme": "histoire",
+    "question": "En quelle année Nelson Mandela a-t-il été libéré de prison ?",
+    "choix": [
+      "1985",
+      "1994",
+      "1990",
+      "1999"
+    ],
+    "bonneReponse": 2,
+    "indice": "Quatre ans avant son élection.",
+    "commentaire": "Nelson Mandela a été libéré le 11 février 1990.",
+    "savaisTu": "Il était emprisonné depuis 1962.",
+    "source": "Wikipédia « Nelson Mandela »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0134",
+    "niveau": "historien",
+    "domaine": "afrique",
+    "theme": "histoire",
+    "question": "Quel pays africain a battu l’armée italienne à la bataille d’Adoua en 1896 ?",
+    "choix": [
+      "L’Éthiopie",
+      "La Libye",
+      "L’Érythrée",
+      "La Somalie"
+    ],
+    "bonneReponse": 0,
+    "indice": "Son empereur s’appelait Ménélik II.",
+    "commentaire": "La victoire d’Adoua a préservé l’indépendance de l’Éthiopie.",
+    "savaisTu": "Elle est devenue un symbole de résistance pour tout le continent.",
+    "source": "Wikipédia « Bataille d’Adoua »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0135",
+    "niveau": "historien",
+    "domaine": "afrique",
+    "theme": "histoire",
+    "question": "Quelle ville était la capitale de l’empire songhaï ?",
+    "choix": [
+      "Tombouctou",
+      "Niani",
+      "Koumbi Saleh",
+      "Gao"
+    ],
+    "bonneReponse": 3,
+    "indice": "Elle se trouve sur le fleuve Niger, au Mali.",
+    "commentaire": "Gao fut la capitale de l’empire songhaï, à son apogée au XVIe siècle.",
+    "savaisTu": "Le tombeau des Askia, à Gao, est inscrit au patrimoine mondial.",
+    "source": "UNESCO « Tombeau des Askia »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0136",
+    "niveau": "historien",
+    "domaine": "afrique",
+    "theme": "histoire",
+    "question": "Quel empereur du Mali est célèbre pour son pèlerinage à La Mecque en 1324, chargé d’or ?",
+    "choix": [
+      "Mansa Moussa",
+      "Soundiata Keïta",
+      "Askia Mohammed",
+      "Sonni Ali Ber"
+    ],
+    "bonneReponse": 0,
+    "indice": "Son titre signifie « roi des rois ».",
+    "commentaire": "Mansa Moussa a distribué tant d’or au Caire que son cours a baissé.",
+    "savaisTu": "Il est souvent présenté comme l’un des hommes les plus riches de l’histoire.",
+    "source": "Wikipédia « Mansa Moussa »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0137",
+    "niveau": "historien",
+    "domaine": "afrique",
+    "theme": "histoire",
+    "question": "Quelle ville était la capitale du royaume ashanti ?",
+    "choix": [
+      "Accra",
+      "Abomey",
+      "Kumasi",
+      "Ifé"
+    ],
+    "bonneReponse": 2,
+    "indice": "Elle se trouve dans le Ghana actuel.",
+    "commentaire": "Kumasi était le centre politique du royaume ashanti.",
+    "savaisTu": "Le Tabouret d’or est le symbole sacré du pouvoir ashanti.",
+    "source": "Wikipédia « Empire ashanti »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0138",
+    "niveau": "historien",
+    "domaine": "afrique",
+    "theme": "histoire",
+    "question": "Comment s’appelle la cité de pierre médiévale qui a donné son nom à un pays d’Afrique australe ?",
+    "choix": [
+      "Méroé",
+      "Aksoum",
+      "Le Grand Zimbabwe",
+      "Kilwa"
+    ],
+    "bonneReponse": 2,
+    "indice": "Le pays porte le même nom.",
+    "commentaire": "Le Grand Zimbabwe est un ensemble de murs de pierre construits sans mortier.",
+    "savaisTu": "« Zimbabwe » signifie « maisons de pierre » en shona.",
+    "source": "UNESCO « Monument national du Grand Zimbabwe »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0139",
+    "niveau": "historien",
+    "domaine": "afrique",
+    "theme": "histoire",
+    "question": "Quel dirigeant a rebaptisé la Haute-Volta « Burkina Faso » en 1984 ?",
+    "choix": [
+      "Blaise Compaoré",
+      "Thomas Sankara",
+      "Maurice Yaméogo",
+      "Sangoulé Lamizana"
+    ],
+    "bonneReponse": 1,
+    "indice": "Il était capitaine de l’armée.",
+    "commentaire": "Burkina Faso signifie « pays des hommes intègres ».",
+    "savaisTu": "Thomas Sankara fut assassiné en 1987.",
+    "source": "Wikipédia « Thomas Sankara »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0140",
+    "niveau": "historien",
+    "domaine": "afrique",
+    "theme": "histoire",
+    "question": "Qui fut le premier Premier ministre du Congo indépendant, en 1960 ?",
+    "choix": [
+      "Joseph Kasa-Vubu",
+      "Mobutu Sese Seko",
+      "Moïse Tshombe",
+      "Patrice Lumumba"
+    ],
+    "bonneReponse": 3,
+    "indice": "Il fut assassiné en 1961.",
+    "commentaire": "Patrice Lumumba fut Premier ministre de juin à septembre 1960.",
+    "savaisTu": "Joseph Kasa-Vubu était alors président.",
+    "source": "Wikipédia « Patrice Lumumba »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0141",
+    "niveau": "historien",
+    "domaine": "afrique",
+    "theme": "histoire",
+    "question": "Quelle ville égyptienne abritait la plus célèbre bibliothèque de l’Antiquité ?",
+    "choix": [
+      "Le Caire",
+      "Alexandrie",
+      "Louxor",
+      "Assouan"
+    ],
+    "bonneReponse": 1,
+    "indice": "Elle porte le nom d’un conquérant grec.",
+    "commentaire": "La bibliothèque d’Alexandrie réunissait les savoirs du monde antique.",
+    "savaisTu": "Une nouvelle bibliothèque, la Bibliotheca Alexandrina, a ouvert en 2002.",
+    "source": "Wikipédia « Bibliothèque d’Alexandrie »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0142",
+    "niveau": "historien",
+    "domaine": "afrique",
+    "theme": "histoire",
+    "question": "Quel royaume de l’actuel Bénin était célèbre pour ses guerrières, les Agojie ?",
+    "choix": [
+      "Le royaume ashanti",
+      "Le royaume du Kongo",
+      "Le royaume du Dahomey",
+      "L’empire du Mali"
+    ],
+    "bonneReponse": 2,
+    "indice": "Sa capitale était Abomey.",
+    "commentaire": "Les Agojie formaient une armée féminine d’élite.",
+    "savaisTu": "Les Européens les appelaient les « Amazones du Dahomey ».",
+    "source": "Wikipédia « Agojie »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0143",
+    "niveau": "historien",
+    "domaine": "afrique",
+    "theme": "histoire",
+    "question": "Quelle révolte d’écoliers contre l’apartheid a éclaté en Afrique du Sud en 1976 ?",
+    "choix": [
+      "Le massacre de Sharpeville",
+      "La marche du sel",
+      "Le soulèvement de Soweto",
+      "La révolte des Mau Mau"
+    ],
+    "bonneReponse": 2,
+    "indice": "C’est le nom d’un township de Johannesburg.",
+    "commentaire": "Les élèves protestaient contre l’enseignement imposé en afrikaans.",
+    "savaisTu": "Le 16 juin est devenu la Journée de la jeunesse en Afrique du Sud.",
+    "source": "Wikipédia « Soulèvement de Soweto »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0144",
+    "niveau": "historien",
+    "domaine": "afrique",
+    "theme": "histoire",
+    "question": "En quelle année l’Algérie est-elle devenue indépendante ?",
+    "choix": [
+      "1962",
+      "1954",
+      "1958",
+      "1960"
+    ],
+    "bonneReponse": 0,
+    "indice": "Huit ans après le début de la guerre.",
+    "commentaire": "L’Algérie est indépendante depuis le 5 juillet 1962.",
+    "savaisTu": "La guerre d’indépendance avait commencé en 1954.",
+    "source": "Wikipédia « Algérie »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0145",
+    "niveau": "historien",
+    "domaine": "monde",
+    "theme": "histoire",
+    "question": "Quelles années marquent le début et la fin de la Première Guerre mondiale ?",
+    "choix": [
+      "1939-1945",
+      "1870-1871",
+      "1904-1910",
+      "1914-1918"
+    ],
+    "bonneReponse": 3,
+    "indice": "Elle s’achève l’année de l’armistice du 11 novembre.",
+    "commentaire": "La Première Guerre mondiale a duré de 1914 à 1918.",
+    "savaisTu": "Des milliers de soldats guinéens y ont combattu au sein des tirailleurs sénégalais.",
+    "source": "Wikipédia « Première Guerre mondiale »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0146",
+    "niveau": "historien",
+    "domaine": "monde",
+    "theme": "histoire",
+    "question": "En quelle année s’est achevée la Seconde Guerre mondiale ?",
+    "choix": [
+      "1918",
+      "1939",
+      "1945",
+      "1950"
+    ],
+    "bonneReponse": 2,
+    "indice": "C’est aussi l’année de création de l’ONU.",
+    "commentaire": "La guerre s’est achevée en Europe en mai 1945, puis en Asie en septembre.",
+    "savaisTu": "Les tirailleurs africains ont participé à la libération de la France.",
+    "source": "Wikipédia « Seconde Guerre mondiale »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0147",
+    "niveau": "historien",
+    "domaine": "monde",
+    "theme": "economie-et-institutions",
+    "question": "Dans quelle ville se trouve le siège de l’Organisation des Nations unies ?",
+    "choix": [
+      "Genève",
+      "Paris",
+      "Washington",
+      "New York"
+    ],
+    "bonneReponse": 3,
+    "indice": "C’est la plus grande ville des États-Unis.",
+    "commentaire": "Le siège de l’ONU est à New York depuis 1952.",
+    "savaisTu": "La Guinée est membre de l’ONU depuis décembre 1958.",
+    "source": "Nations unies, site officiel",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0148",
+    "niveau": "historien",
+    "domaine": "monde",
+    "theme": "histoire",
+    "question": "En quelle année a commencé la Révolution française ?",
+    "choix": [
+      "1776",
+      "1789",
+      "1815",
+      "1848"
+    ],
+    "bonneReponse": 1,
+    "indice": "La prise de la Bastille a lieu un 14 juillet.",
+    "commentaire": "La Révolution française commence en 1789.",
+    "savaisTu": "Elle a proclamé la Déclaration des droits de l’homme et du citoyen.",
+    "source": "Wikipédia « Révolution française »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0149",
+    "niveau": "historien",
+    "domaine": "monde",
+    "theme": "histoire",
+    "question": "En quelle année Christophe Colomb a-t-il atteint l’Amérique ?",
+    "choix": [
+      "1492",
+      "1415",
+      "1519",
+      "1607"
+    ],
+    "bonneReponse": 0,
+    "indice": "C’est à la fin du XVe siècle.",
+    "commentaire": "Christophe Colomb a atteint les Caraïbes en 1492.",
+    "savaisTu": "Il pensait être arrivé en Asie.",
+    "source": "Wikipédia « Christophe Colomb »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0150",
+    "niveau": "historien",
+    "domaine": "monde",
+    "theme": "histoire",
+    "question": "En quelle année le mur de Berlin est-il tombé ?",
+    "choix": [
+      "1961",
+      "1989",
+      "1975",
+      "1991"
+    ],
+    "bonneReponse": 1,
+    "indice": "Deux siècles exactement après la Révolution française.",
+    "commentaire": "Le mur de Berlin est tombé le 9 novembre 1989.",
+    "savaisTu": "L’Allemagne a été réunifiée l’année suivante.",
+    "source": "Wikipédia « Mur de Berlin »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0151",
+    "niveau": "historien",
+    "domaine": "monde",
+    "theme": "sciences-et-decouvertes",
+    "question": "Qui fut le premier homme à marcher sur la Lune, en 1969 ?",
+    "choix": [
+      "Youri Gagarine",
+      "Buzz Aldrin",
+      "John Glenn",
+      "Neil Armstrong"
+    ],
+    "bonneReponse": 3,
+    "indice": "Il était le commandant d’Apollo 11.",
+    "commentaire": "Neil Armstrong a posé le pied sur la Lune le 21 juillet 1969 (heure de Paris).",
+    "savaisTu": "Buzz Aldrin l’a suivi quelques minutes plus tard.",
+    "source": "NASA « Apollo 11 »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0152",
+    "niveau": "historien",
+    "domaine": "monde",
+    "theme": "histoire",
+    "question": "Quel militant des droits civiques a prononcé le discours « I have a dream » ?",
+    "choix": [
+      "Malcolm X",
+      "Martin Luther King",
+      "Barack Obama",
+      "Nelson Mandela"
+    ],
+    "bonneReponse": 1,
+    "indice": "Il était pasteur aux États-Unis.",
+    "commentaire": "Martin Luther King a prononcé ce discours à Washington en 1963.",
+    "savaisTu": "Il a reçu le prix Nobel de la paix en 1964.",
+    "source": "Wikipédia « I have a dream »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0153",
+    "niveau": "historien",
+    "domaine": "monde",
+    "theme": "histoire",
+    "question": "Comment appelait-on les soldats africains de l’armée coloniale française ?",
+    "choix": [
+      "Les spahis algériens",
+      "Les tirailleurs sénégalais",
+      "Les zouaves",
+      "Les askaris"
+    ],
+    "bonneReponse": 1,
+    "indice": "Ils ne venaient pas tous du Sénégal.",
+    "commentaire": "Les tirailleurs sénégalais venaient de toute l’Afrique occidentale française.",
+    "savaisTu": "De nombreux Guinéens ont servi dans ces régiments.",
+    "source": "Wikipédia « Tirailleurs sénégalais »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0154",
+    "niveau": "historien",
+    "domaine": "monde",
+    "theme": "histoire",
+    "question": "Quel dirigeant a mené l’Inde vers l’indépendance par la non-violence ?",
+    "choix": [
+      "Nehru",
+      "Gandhi",
+      "Bouddha",
+      "Mandela"
+    ],
+    "bonneReponse": 1,
+    "indice": "On le surnommait « Mahatma ».",
+    "commentaire": "Gandhi a conduit la lutte non violente contre la domination britannique.",
+    "savaisTu": "Avant l’Inde, Gandhi avait milité en Afrique du Sud.",
+    "source": "Wikipédia « Gandhi »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0155",
+    "niveau": "historien",
+    "domaine": "monde",
+    "theme": "sciences-et-decouvertes",
+    "question": "Qui a mis au point l’imprimerie à caractères mobiles en Europe, vers 1450 ?",
+    "choix": [
+      "Léonard de Vinci",
+      "Galilée",
+      "Newton",
+      "Gutenberg"
+    ],
+    "bonneReponse": 3,
+    "indice": "Il était allemand.",
+    "commentaire": "Gutenberg a mis au point l’imprimerie à caractères mobiles vers 1450.",
+    "savaisTu": "Le premier grand livre imprimé fut une Bible.",
+    "source": "Wikipédia « Johannes Gutenberg »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0156",
+    "niveau": "historien",
+    "domaine": "monde",
+    "theme": "geographie",
+    "question": "Quel est le plus grand océan du monde ?",
+    "choix": [
+      "L’océan Pacifique",
+      "L’océan Atlantique",
+      "L’océan Indien",
+      "L’océan Arctique"
+    ],
+    "bonneReponse": 0,
+    "indice": "Son nom signifie « paisible ».",
+    "commentaire": "L’océan Pacifique couvre près d’un tiers de la surface de la Terre.",
+    "savaisTu": "Il est plus grand que toutes les terres émergées réunies.",
+    "source": "Wikipédia « Océan Pacifique »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0157",
+    "niveau": "historien",
+    "domaine": "monde",
+    "theme": "geographie",
+    "question": "Quel est le plus haut sommet du monde ?",
+    "choix": [
+      "Le Kilimandjaro",
+      "Le mont Blanc",
+      "L’Everest",
+      "L’Aconcagua"
+    ],
+    "bonneReponse": 2,
+    "indice": "Il se trouve dans l’Himalaya.",
+    "commentaire": "L’Everest culmine à environ 8 849 m.",
+    "savaisTu": "Il se trouve à la frontière entre le Népal et la Chine.",
+    "source": "Wikipédia « Everest »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0158",
+    "niveau": "historien",
+    "domaine": "monde",
+    "theme": "culture-et-patrimoine",
+    "question": "Dans quel pays se trouve la Grande Muraille ?",
+    "choix": [
+      "Le Japon",
+      "L’Inde",
+      "La Mongolie",
+      "La Chine"
+    ],
+    "bonneReponse": 3,
+    "indice": "C’est le pays le plus peuplé d’Asie de l’Est.",
+    "commentaire": "La Grande Muraille de Chine s’étend sur des milliers de kilomètres.",
+    "savaisTu": "Elle a été construite et reconstruite pendant plus de deux mille ans.",
+    "source": "UNESCO « La Grande Muraille »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0159",
+    "niveau": "historien",
+    "domaine": "monde",
+    "theme": "histoire",
+    "question": "Quel pays est devenu en 1804 la première république noire indépendante ?",
+    "choix": [
+      "Haïti",
+      "Le Liberia",
+      "La Jamaïque",
+      "Cuba"
+    ],
+    "bonneReponse": 0,
+    "indice": "Toussaint Louverture y a mené la révolte.",
+    "commentaire": "Haïti a proclamé son indépendance le 1er janvier 1804.",
+    "savaisTu": "C’est la seule révolte d’esclaves ayant abouti à la création d’un État.",
+    "source": "Wikipédia « Haïti »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0160",
+    "niveau": "historien",
+    "domaine": "monde",
+    "theme": "economie-et-institutions",
+    "question": "En quelle année l’ONU a-t-elle adopté la Déclaration universelle des droits de l’homme ?",
+    "choix": [
+      "1945",
+      "1948",
+      "1958",
+      "1966"
+    ],
+    "bonneReponse": 1,
+    "indice": "Trois ans après la fin de la Seconde Guerre mondiale.",
+    "commentaire": "La Déclaration a été adoptée à Paris le 10 décembre 1948.",
+    "savaisTu": "Le 10 décembre est la Journée des droits de l’homme.",
+    "source": "Nations unies, site officiel",
+    "statut": "a-valider",
+    "valideePar": ""
+  }
+]

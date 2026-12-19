@@ -1,0 +1,11 @@
+{
+  "name": "quizgn",
+  "version": "3.3.0",
+  "private": true,
+  "description": "QuizGN – Deviens Sage de la Cité",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "verifier": "node outils/verifier-questions.js"
+  }
+}

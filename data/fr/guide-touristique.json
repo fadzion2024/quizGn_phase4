@@ -1,0 +1,802 @@
+[
+  {
+    "id": "QGN-0081",
+    "niveau": "guide-touristique",
+    "domaine": "guinee",
+    "theme": "culture-et-patrimoine",
+    "question": "Dans quelle ville se trouve la Grande mosquée Fayçal ?",
+    "choix": [
+      "Labé",
+      "Kankan",
+      "Kindia",
+      "Conakry"
+    ],
+    "bonneReponse": 3,
+    "indice": "C’est la capitale.",
+    "commentaire": "La Grande mosquée Fayçal est l’un des plus grands édifices religieux de Conakry.",
+    "savaisTu": "Elle a été financée par l’Arabie saoudite et inaugurée dans les années 1980.",
+    "source": "Wikipédia « Grande mosquée Fayçal de Conakry »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0082",
+    "niveau": "guide-touristique",
+    "domaine": "guinee",
+    "theme": "geographie",
+    "question": "Près de quelle ville du Fouta Djallon se trouvent les chutes de Kinkon ?",
+    "choix": [
+      "Kankan",
+      "Boké",
+      "Faranah",
+      "Pita"
+    ],
+    "bonneReponse": 3,
+    "indice": "C’est une ville entre Mamou et Labé.",
+    "commentaire": "Les chutes de Kinkon se trouvent près de Pita, sur la rivière Kokoulo.",
+    "savaisTu": "Un barrage hydroélectrique a été construit sur le site.",
+    "source": "Wikipédia « Chutes de Kinkon »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0083",
+    "niveau": "guide-touristique",
+    "domaine": "guinee",
+    "theme": "culture-et-patrimoine",
+    "question": "Dans quel quartier de Conakry se trouve le Musée national ?",
+    "choix": [
+      "Sandervalia",
+      "Matam",
+      "Bambeto",
+      "Kipé"
+    ],
+    "bonneReponse": 0,
+    "indice": "Le nom vient d’un explorateur français du XIXe siècle.",
+    "commentaire": "Le Musée national de Guinée est installé à Sandervalia, à Kaloum.",
+    "savaisTu": "Le quartier porte le nom d’Aimé Olivier de Sanderval.",
+    "source": "Wikipédia « Musée national de Guinée »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0084",
+    "niveau": "guide-touristique",
+    "domaine": "guinee",
+    "theme": "geographie",
+    "question": "Quel parc national protège une grande zone de forêt sèche et de savane en Haute-Guinée ?",
+    "choix": [
+      "Le parc du Niokolo-Koba",
+      "Le parc national de Taï",
+      "Le parc W",
+      "Le parc national du Haut-Niger"
+    ],
+    "bonneReponse": 3,
+    "indice": "Son nom évoque le grand fleuve de la région.",
+    "commentaire": "Le parc national du Haut-Niger se situe entre Faranah et Kouroussa.",
+    "savaisTu": "On peut y observer des chimpanzés et de nombreuses espèces d’oiseaux.",
+    "source": "Wikipédia « Parc national du Haut-Niger »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0085",
+    "niveau": "guide-touristique",
+    "domaine": "guinee",
+    "theme": "sciences-et-decouvertes",
+    "question": "Près de quel village de Guinée forestière étudie-t-on depuis 1976 des chimpanzés qui utilisent des outils ?",
+    "choix": [
+      "Gouéké",
+      "Bossou",
+      "Macenta",
+      "Kissidougou"
+    ],
+    "bonneReponse": 1,
+    "indice": "Il se trouve près du mont Nimba.",
+    "commentaire": "À Bossou, les chimpanzés cassent des noix avec des pierres.",
+    "savaisTu": "Des chercheurs japonais y observent les chimpanzés depuis 1976.",
+    "source": "Wikipédia « Bossou »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0086",
+    "niveau": "guide-touristique",
+    "domaine": "guinee",
+    "theme": "geographie",
+    "question": "Quelle ville du Fouta Djallon est réputée pour son climat frais et ses pins ?",
+    "choix": [
+      "Dalaba",
+      "Boké",
+      "Kankan",
+      "Faranah"
+    ],
+    "bonneReponse": 0,
+    "indice": "Elle est située à plus de 1 000 m d’altitude.",
+    "commentaire": "Dalaba était un lieu de villégiature dès l’époque coloniale.",
+    "savaisTu": "La case de Belle-Vue, à Dalaba, a accueilli des rencontres politiques historiques.",
+    "source": "Wikipédia « Dalaba »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0087",
+    "niveau": "guide-touristique",
+    "domaine": "guinee",
+    "theme": "geographie",
+    "question": "Quelle ville est surnommée le « carrefour » de la Guinée, entre la côte, le Fouta et la Haute-Guinée ?",
+    "choix": [
+      "Labé",
+      "Kindia",
+      "Mamou",
+      "Boké"
+    ],
+    "bonneReponse": 2,
+    "indice": "Elle est l’entrée du Fouta Djallon.",
+    "commentaire": "Mamou relie les grandes routes du pays.",
+    "savaisTu": "Mamou est la porte d’entrée du Fouta Djallon depuis Conakry.",
+    "source": "Wikipédia « Mamou »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0088",
+    "niveau": "guide-touristique",
+    "domaine": "guinee",
+    "theme": "culture-et-patrimoine",
+    "question": "Quelle ville de Haute-Guinée est un centre historique du commerce et de l’enseignement coranique ?",
+    "choix": [
+      "Boké",
+      "Pita",
+      "Dubréka",
+      "Kankan"
+    ],
+    "bonneReponse": 3,
+    "indice": "Elle est traversée par le Milo.",
+    "commentaire": "Kankan est un grand centre commercial et religieux depuis des siècles.",
+    "savaisTu": "Kankan est l’une des plus grandes villes du pays.",
+    "source": "Wikipédia « Kankan »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0089",
+    "niveau": "guide-touristique",
+    "domaine": "guinee",
+    "theme": "geographie",
+    "question": "Dans quelle préfecture se trouvent les sources du fleuve Niger ?",
+    "choix": [
+      "Labé",
+      "Faranah",
+      "Boké",
+      "Kindia"
+    ],
+    "bonneReponse": 1,
+    "indice": "C’est une ville de Haute-Guinée proche de la Sierra Leone.",
+    "commentaire": "Les sources du Niger se trouvent dans la préfecture de Faranah.",
+    "savaisTu": "Faranah est aussi la ville natale d’Ahmed Sékou Touré.",
+    "source": "Wikipédia « Faranah »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0090",
+    "niveau": "guide-touristique",
+    "domaine": "guinee",
+    "theme": "economie-et-institutions",
+    "question": "Quel port de Basse-Guinée sert surtout à exporter la bauxite ?",
+    "choix": [
+      "Conakry",
+      "Kamsar",
+      "Dubréka",
+      "Coyah"
+    ],
+    "bonneReponse": 1,
+    "indice": "Il se trouve dans la région de Boké.",
+    "commentaire": "Le port de Kamsar exporte la bauxite extraite dans la région de Boké.",
+    "savaisTu": "Kamsar est reliée aux mines par une voie ferrée.",
+    "source": "Wikipédia « Kamsar »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0091",
+    "niveau": "guide-touristique",
+    "domaine": "guinee",
+    "theme": "geographie",
+    "question": "Avec quel pays la Guinée partage-t-elle le site du mont Nimba inscrit à l’UNESCO ?",
+    "choix": [
+      "Le Mali",
+      "Le Sénégal",
+      "La Sierra Leone",
+      "La Côte d’Ivoire"
+    ],
+    "bonneReponse": 3,
+    "indice": "C’est le voisin du sud-est.",
+    "commentaire": "Le bien UNESCO du mont Nimba s’étend sur la Guinée et la Côte d’Ivoire.",
+    "savaisTu": "Le massif touche aussi le Liberia, mais hors du site classé.",
+    "source": "UNESCO « Réserve naturelle intégrale du mont Nimba »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0092",
+    "niveau": "guide-touristique",
+    "domaine": "guinee",
+    "theme": "geographie",
+    "question": "Dans quelle préfecture peut-on voir la célèbre formation rocheuse appelée la « Dame de Mali » ?",
+    "choix": [
+      "Pita",
+      "Tougué",
+      "Koubia",
+      "Mali (Labé)"
+    ],
+    "bonneReponse": 3,
+    "indice": "La préfecture porte le même nom qu’un pays voisin.",
+    "commentaire": "La Dame de Mali est un rocher en forme de visage, en Moyenne-Guinée.",
+    "savaisTu": "La ville de Mali, au Fouta Djallon, ne doit pas être confondue avec le pays.",
+    "source": "Wikipédia « Mali (Guinée) »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0093",
+    "niveau": "guide-touristique",
+    "domaine": "guinee",
+    "theme": "culture-et-patrimoine",
+    "question": "Comment s’appelle le tissu teint à l’indigo, typique du Fouta Djallon ?",
+    "choix": [
+      "Le kente",
+      "Le bogolan",
+      "Le wax",
+      "Le leppi"
+    ],
+    "bonneReponse": 3,
+    "indice": "Son nom est en pular.",
+    "commentaire": "Le leppi est un tissu teint à l’indigo, porté lors des grandes occasions.",
+    "savaisTu": "Le kente vient du Ghana, le bogolan du Mali.",
+    "source": "Wikipédia « Leppi »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0094",
+    "niveau": "guide-touristique",
+    "domaine": "guinee",
+    "theme": "culture-et-patrimoine",
+    "question": "Quelle boisson est préparée à partir de fleurs d’hibiscus ?",
+    "choix": [
+      "Le bissap (foléré)",
+      "Le gingembre",
+      "Le lait caillé",
+      "Le dégué"
+    ],
+    "bonneReponse": 0,
+    "indice": "Elle est rouge foncé.",
+    "commentaire": "Le jus de bissap, ou foléré, est très consommé en Guinée.",
+    "savaisTu": "On le sert frais, souvent parfumé à la menthe.",
+    "source": "Wikipédia « Bissap »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0095",
+    "niveau": "guide-touristique",
+    "domaine": "guinee",
+    "theme": "culture-et-patrimoine",
+    "question": "Quel est le rôle traditionnel des griots dans la société mandingue ?",
+    "choix": [
+      "Fabriquer les outils en fer",
+      "Garder et transmettre la mémoire par la parole et la musique",
+      "Soigner par les plantes",
+      "Diriger les chasses"
+    ],
+    "bonneReponse": 1,
+    "indice": "Ils racontent les généalogies et l’histoire.",
+    "commentaire": "Les griots sont les gardiens de la mémoire, des généalogies et des épopées.",
+    "savaisTu": "Les forgerons et les chasseurs forment d’autres groupes de la société mandingue.",
+    "source": "Wikipédia « Griot »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0096",
+    "niveau": "guide-touristique",
+    "domaine": "guinee",
+    "theme": "geographie",
+    "question": "Quelle région naturelle compte le plus de mangroves ?",
+    "choix": [
+      "La Moyenne-Guinée",
+      "La Haute-Guinée",
+      "La Basse-Guinée",
+      "La Guinée forestière"
+    ],
+    "bonneReponse": 2,
+    "indice": "Les mangroves poussent au bord de la mer.",
+    "commentaire": "Les mangroves bordent le littoral de Basse-Guinée.",
+    "savaisTu": "Les mangroves servent de nurserie aux poissons et protègent les côtes.",
+    "source": "Wikipédia « Basse-Guinée »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0097",
+    "niveau": "guide-touristique",
+    "domaine": "guinee",
+    "theme": "geographie",
+    "question": "Près de quelle ville se trouve le parc national du Badiar ?",
+    "choix": [
+      "Koundara",
+      "Kissidougou",
+      "Siguiri",
+      "Forécariah"
+    ],
+    "bonneReponse": 0,
+    "indice": "Elle est proche de la frontière sénégalaise.",
+    "commentaire": "Le parc du Badiar prolonge le parc du Niokolo-Koba du Sénégal.",
+    "savaisTu": "Koundara a accueilli le FENAC en 2025.",
+    "source": "Wikipédia « Parc national du Badiar »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0098",
+    "niveau": "guide-touristique",
+    "domaine": "guinee",
+    "theme": "culture-et-patrimoine",
+    "question": "Quel Guinéen a fondé la troupe Les Ballets africains ?",
+    "choix": [
+      "Keïta Fodéba",
+      "Mory Kanté",
+      "Camara Laye",
+      "Sékou Touré"
+    ],
+    "bonneReponse": 0,
+    "indice": "Il fut ensuite ministre.",
+    "commentaire": "Keïta Fodéba a fondé Les Ballets africains dans les années 1950.",
+    "savaisTu": "La troupe a fait connaître les danses guinéennes dans le monde entier.",
+    "source": "Wikipédia « Keïta Fodéba »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0099",
+    "niveau": "guide-touristique",
+    "domaine": "guinee",
+    "theme": "culture-et-patrimoine",
+    "question": "Comment s’appelait l’orchestre féminin de la gendarmerie guinéenne, créé en 1961 ?",
+    "choix": [
+      "Les Sœurs Zouma",
+      "Les Amazones de Guinée",
+      "Les Go de Koteba",
+      "Les Nana Benz"
+    ],
+    "bonneReponse": 1,
+    "indice": "Le nom évoque des guerrières de légende.",
+    "commentaire": "Les Amazones de Guinée sont l’un des premiers orchestres entièrement féminins d’Afrique.",
+    "savaisTu": "Le groupe a enregistré de nombreux disques pour le label Syliphone.",
+    "source": "Wikipédia « Les Amazones de Guinée »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0100",
+    "niveau": "guide-touristique",
+    "domaine": "guinee",
+    "theme": "sciences-et-decouvertes",
+    "question": "Quelle ville abrite l’institut de recherche appelé « Pastoria » ?",
+    "choix": [
+      "Kindia",
+      "Labé",
+      "Kankan",
+      "Boké"
+    ],
+    "bonneReponse": 0,
+    "indice": "C’est la ville des fruits, à l’est de Conakry.",
+    "commentaire": "Pastoria est un institut de recherche fondé à Kindia à l’époque de l’Institut Pasteur.",
+    "savaisTu": "Il a longtemps étudié les venins de serpent et les sérums.",
+    "source": "Wikipédia « Kindia »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0101",
+    "niveau": "guide-touristique",
+    "domaine": "afrique",
+    "theme": "geographie",
+    "question": "Quelle est la capitale politique officielle de la Côte d’Ivoire ?",
+    "choix": [
+      "Abidjan",
+      "Bouaké",
+      "Yamoussoukro",
+      "Korhogo"
+    ],
+    "bonneReponse": 2,
+    "indice": "Ce n’est pas la plus grande ville du pays.",
+    "commentaire": "Yamoussoukro est la capitale politique ; Abidjan reste la capitale économique.",
+    "savaisTu": "Yamoussoukro abrite la basilique Notre-Dame-de-la-Paix.",
+    "source": "Wikipédia « Yamoussoukro »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0102",
+    "niveau": "guide-touristique",
+    "domaine": "afrique",
+    "theme": "geographie",
+    "question": "Quel est le plus grand pays d’Afrique par sa superficie ?",
+    "choix": [
+      "La RD Congo",
+      "L’Algérie",
+      "Le Soudan",
+      "La Libye"
+    ],
+    "bonneReponse": 1,
+    "indice": "Il se trouve au nord du continent.",
+    "commentaire": "L’Algérie est le plus grand pays d’Afrique depuis la partition du Soudan en 2011.",
+    "savaisTu": "Le Sahara couvre la plus grande partie du territoire algérien.",
+    "source": "Wikipédia « Algérie »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0103",
+    "niveau": "guide-touristique",
+    "domaine": "afrique",
+    "theme": "geographie",
+    "question": "Dans quel pays se trouve le Kilimandjaro, plus haut sommet d’Afrique ?",
+    "choix": [
+      "La Tanzanie",
+      "Le Kenya",
+      "L’Éthiopie",
+      "L’Ouganda"
+    ],
+    "bonneReponse": 0,
+    "indice": "Ce pays possède aussi l’île de Zanzibar.",
+    "commentaire": "Le Kilimandjaro culmine à 5 895 m en Tanzanie.",
+    "savaisTu": "Son sommet est couvert de glace malgré la proximité de l’équateur.",
+    "source": "Wikipédia « Kilimandjaro »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0104",
+    "niveau": "guide-touristique",
+    "domaine": "afrique",
+    "theme": "geographie",
+    "question": "Quel est le plus grand lac d’Afrique ?",
+    "choix": [
+      "Le lac Tanganyika",
+      "Le lac Tchad",
+      "Le lac Victoria",
+      "Le lac Malawi"
+    ],
+    "bonneReponse": 2,
+    "indice": "Il porte le nom d’une reine britannique.",
+    "commentaire": "Le lac Victoria est partagé entre l’Ouganda, le Kenya et la Tanzanie.",
+    "savaisTu": "C’est l’une des sources du Nil.",
+    "source": "Wikipédia « Lac Victoria »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0105",
+    "niveau": "guide-touristique",
+    "domaine": "afrique",
+    "theme": "culture-et-patrimoine",
+    "question": "Dans quel pays se trouvent les pyramides de Gizeh ?",
+    "choix": [
+      "Le Soudan",
+      "Le Maroc",
+      "L’Égypte",
+      "La Libye"
+    ],
+    "bonneReponse": 2,
+    "indice": "Le Nil traverse ce pays.",
+    "commentaire": "Les pyramides de Gizeh se trouvent près du Caire.",
+    "savaisTu": "La grande pyramide est la seule des sept merveilles du monde antique encore debout.",
+    "source": "Wikipédia « Pyramides de Gizeh »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0106",
+    "niveau": "guide-touristique",
+    "domaine": "afrique",
+    "theme": "culture-et-patrimoine",
+    "question": "Dans quel pays se trouve Tombouctou, ville des mosquées de terre et des manuscrits anciens ?",
+    "choix": [
+      "Le Niger",
+      "Le Sénégal",
+      "La Mauritanie",
+      "Le Mali"
+    ],
+    "bonneReponse": 3,
+    "indice": "C’est un voisin de la Guinée.",
+    "commentaire": "Tombouctou fut un grand centre de savoir à l’époque des empires du Mali et songhaï.",
+    "savaisTu": "Des milliers de manuscrits anciens y sont conservés.",
+    "source": "UNESCO « Tombouctou »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0107",
+    "niveau": "guide-touristique",
+    "domaine": "afrique",
+    "theme": "histoire",
+    "question": "Quelle île, au large de Dakar, est un lieu de mémoire de la traite négrière ?",
+    "choix": [
+      "L’île de Zanzibar",
+      "L’île de Gorée",
+      "L’île Maurice",
+      "L’île de Bioko"
+    ],
+    "bonneReponse": 1,
+    "indice": "On y visite la Maison des esclaves.",
+    "commentaire": "Gorée est inscrite au patrimoine mondial de l’UNESCO.",
+    "savaisTu": "La Maison des esclaves de Gorée a été transformée en musée.",
+    "source": "UNESCO « Île de Gorée »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0108",
+    "niveau": "guide-touristique",
+    "domaine": "afrique",
+    "theme": "geographie",
+    "question": "Entre quels pays se trouvent les chutes Victoria ?",
+    "choix": [
+      "Le Kenya et la Tanzanie",
+      "La Zambie et le Zimbabwe",
+      "L’Angola et la Namibie",
+      "Le Mozambique et le Malawi"
+    ],
+    "bonneReponse": 1,
+    "indice": "Elles se trouvent sur le fleuve Zambèze.",
+    "commentaire": "Les chutes Victoria marquent la frontière entre la Zambie et le Zimbabwe.",
+    "savaisTu": "Leur nom local signifie « la fumée qui gronde ».",
+    "source": "Wikipédia « Chutes Victoria »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0109",
+    "niveau": "guide-touristique",
+    "domaine": "afrique",
+    "theme": "geographie",
+    "question": "Quel est le plus grand désert chaud du monde ?",
+    "choix": [
+      "Le Kalahari",
+      "Le Namib",
+      "Le Sahara",
+      "Le désert d’Arabie"
+    ],
+    "bonneReponse": 2,
+    "indice": "Il couvre le nord de l’Afrique.",
+    "commentaire": "Le Sahara couvre environ 9 millions de km².",
+    "savaisTu": "Le Sahara n’a pas toujours été un désert : il était vert il y a quelques milliers d’années.",
+    "source": "Wikipédia « Sahara »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0110",
+    "niveau": "guide-touristique",
+    "domaine": "afrique",
+    "theme": "culture-et-patrimoine",
+    "question": "Dans quel pays se trouvent les églises taillées dans la roche de Lalibela ?",
+    "choix": [
+      "L’Éthiopie",
+      "L’Égypte",
+      "Le Soudan",
+      "L’Érythrée"
+    ],
+    "bonneReponse": 0,
+    "indice": "Sa capitale est Addis-Abeba.",
+    "commentaire": "Les églises de Lalibela ont été creusées dans la roche au Moyen Âge.",
+    "savaisTu": "Elles sont inscrites au patrimoine mondial de l’UNESCO.",
+    "source": "UNESCO « Églises creusées dans le roc de Lalibela »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0111",
+    "niveau": "guide-touristique",
+    "domaine": "afrique",
+    "theme": "histoire",
+    "question": "Qui fut le premier président noir de l’Afrique du Sud, élu en 1994 ?",
+    "choix": [
+      "Desmond Tutu",
+      "Nelson Mandela",
+      "Thabo Mbeki",
+      "Jacob Zuma"
+    ],
+    "bonneReponse": 1,
+    "indice": "Il a passé 27 ans en prison.",
+    "commentaire": "Nelson Mandela a été élu en 1994, après la fin de l’apartheid.",
+    "savaisTu": "Il a reçu le prix Nobel de la paix en 1993.",
+    "source": "Wikipédia « Nelson Mandela »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0112",
+    "niveau": "guide-touristique",
+    "domaine": "afrique",
+    "theme": "economie-et-institutions",
+    "question": "Dans quelle ville se trouve le siège de l’Union africaine ?",
+    "choix": [
+      "Abuja",
+      "Le Caire",
+      "Addis-Abeba",
+      "Nairobi"
+    ],
+    "bonneReponse": 2,
+    "indice": "C’est la capitale de l’Éthiopie.",
+    "commentaire": "L’Union africaine a son siège à Addis-Abeba.",
+    "savaisTu": "L’OUA, qui l’a précédée, y avait aussi son siège dès 1963.",
+    "source": "Union africaine, site officiel",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0113",
+    "niveau": "guide-touristique",
+    "domaine": "afrique",
+    "theme": "culture-et-patrimoine",
+    "question": "Dans quel pays se trouve la Grande mosquée de Djenné, plus grand édifice en terre crue du monde ?",
+    "choix": [
+      "Le Burkina Faso",
+      "Le Mali",
+      "Le Niger",
+      "Le Sénégal"
+    ],
+    "bonneReponse": 1,
+    "indice": "C’est un pays du fleuve Niger.",
+    "commentaire": "La Grande mosquée de Djenné est reconstruite en banco.",
+    "savaisTu": "Chaque année, les habitants la recrépissent lors d’une grande fête.",
+    "source": "UNESCO « Villes anciennes de Djenné »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0114",
+    "niveau": "guide-touristique",
+    "domaine": "afrique",
+    "theme": "culture-et-patrimoine",
+    "question": "De quel pays vient le kente, tissu tissé aux couleurs vives ?",
+    "choix": [
+      "Le Nigeria",
+      "Le Togo",
+      "Le Ghana",
+      "Le Kenya"
+    ],
+    "bonneReponse": 2,
+    "indice": "Sa capitale est Accra.",
+    "commentaire": "Le kente est un tissu traditionnel des Ashantis et des Ewés.",
+    "savaisTu": "Le kente était autrefois réservé aux rois.",
+    "source": "Wikipédia « Kente »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0115",
+    "niveau": "guide-touristique",
+    "domaine": "afrique",
+    "theme": "geographie",
+    "question": "Dans quel pays se trouve le delta de l’Okavango, un fleuve qui se perd dans le désert ?",
+    "choix": [
+      "Le Botswana",
+      "La Namibie",
+      "L’Angola",
+      "La Zambie"
+    ],
+    "bonneReponse": 0,
+    "indice": "Ce pays est voisin de l’Afrique du Sud.",
+    "commentaire": "L’Okavango ne rejoint jamais la mer : il se perd dans le Kalahari.",
+    "savaisTu": "Le delta est inscrit au patrimoine mondial de l’UNESCO.",
+    "source": "UNESCO « Delta de l’Okavango »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0116",
+    "niveau": "guide-touristique",
+    "domaine": "afrique",
+    "theme": "sciences-et-decouvertes",
+    "question": "Sur quelle île africaine vivent les lémuriens à l’état sauvage ?",
+    "choix": [
+      "Zanzibar",
+      "Maurice",
+      "Madagascar",
+      "São Tomé"
+    ],
+    "bonneReponse": 2,
+    "indice": "C’est la plus grande île d’Afrique.",
+    "commentaire": "Les lémuriens n’existent naturellement qu’à Madagascar.",
+    "savaisTu": "Madagascar abrite de nombreuses espèces qu’on ne trouve nulle part ailleurs.",
+    "source": "Wikipédia « Lemuriformes »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0117",
+    "niveau": "guide-touristique",
+    "domaine": "afrique",
+    "theme": "histoire",
+    "question": "Quelle Kényane fut la première femme africaine à recevoir le prix Nobel de la paix, en 2004 ?",
+    "choix": [
+      "Ellen Johnson Sirleaf",
+      "Leymah Gbowee",
+      "Wangari Maathai",
+      "Miriam Makeba"
+    ],
+    "bonneReponse": 2,
+    "indice": "Elle a fondé le mouvement de la Ceinture verte.",
+    "commentaire": "Wangari Maathai a été récompensée pour son action pour l’environnement.",
+    "savaisTu": "Son mouvement a fait planter des dizaines de millions d’arbres.",
+    "source": "Fondation Nobel",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0118",
+    "niveau": "guide-touristique",
+    "domaine": "afrique",
+    "theme": "geographie",
+    "question": "Quel canal relie la mer Méditerranée à la mer Rouge ?",
+    "choix": [
+      "Le canal de Panama",
+      "Le canal de Kiel",
+      "Le canal du Midi",
+      "Le canal de Suez"
+    ],
+    "bonneReponse": 3,
+    "indice": "Il se trouve en Égypte.",
+    "commentaire": "Le canal de Suez a été inauguré en 1869.",
+    "savaisTu": "Il évite aux navires de faire le tour de l’Afrique.",
+    "source": "Wikipédia « Canal de Suez »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0119",
+    "niveau": "guide-touristique",
+    "domaine": "afrique",
+    "theme": "histoire",
+    "question": "Quel pays fut le premier d’Afrique subsaharienne à devenir indépendant de la colonisation, en 1957 ?",
+    "choix": [
+      "La Guinée",
+      "Le Sénégal",
+      "Le Nigeria",
+      "Le Ghana"
+    ],
+    "bonneReponse": 3,
+    "indice": "Son premier dirigeant fut Kwame Nkrumah.",
+    "commentaire": "Le Ghana est devenu indépendant le 6 mars 1957.",
+    "savaisTu": "La Guinée a suivi un an plus tard, en 1958.",
+    "source": "Wikipédia « Ghana »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0120",
+    "niveau": "guide-touristique",
+    "domaine": "afrique",
+    "theme": "culture-et-patrimoine",
+    "question": "Dans quelle partie de l’Afrique le swahili est-il surtout parlé ?",
+    "choix": [
+      "L’Afrique de l’Est",
+      "L’Afrique de l’Ouest",
+      "L’Afrique du Nord",
+      "L’Afrique australe"
+    ],
+    "bonneReponse": 0,
+    "indice": "On le parle en Tanzanie et au Kenya.",
+    "commentaire": "Le swahili est une langue véhiculaire d’Afrique de l’Est.",
+    "savaisTu": "Le swahili est une langue de travail de l’Union africaine.",
+    "source": "Wikipédia « Swahili »",
+    "statut": "a-valider",
+    "valideePar": ""
+  }
+]

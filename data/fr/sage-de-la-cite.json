@@ -1,0 +1,802 @@
+[
+  {
+    "id": "QGN-0161",
+    "niveau": "sage-de-la-cite",
+    "domaine": "afrique",
+    "theme": "histoire",
+    "question": "Quel historien sénégalais a défendu l’origine africaine de la civilisation égyptienne ?",
+    "choix": [
+      "Léopold Sédar Senghor",
+      "Cheikh Anta Diop",
+      "Amadou Hampâté Bâ",
+      "Joseph Ki-Zerbo"
+    ],
+    "bonneReponse": 1,
+    "indice": "L’université de Dakar porte son nom.",
+    "commentaire": "Cheikh Anta Diop a publié « Nations nègres et culture » en 1954.",
+    "savaisTu": "Il était aussi physicien et chimiste.",
+    "source": "Wikipédia « Cheikh Anta Diop »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0162",
+    "niveau": "sage-de-la-cite",
+    "domaine": "afrique",
+    "theme": "culture-et-patrimoine",
+    "question": "Quel écrivain nigérian fut le premier Africain à recevoir le prix Nobel de littérature, en 1986 ?",
+    "choix": [
+      "Chinua Achebe",
+      "Ngũgĩ wa Thiong’o",
+      "Wole Soyinka",
+      "Naguib Mahfouz"
+    ],
+    "bonneReponse": 2,
+    "indice": "Il est aussi dramaturge.",
+    "commentaire": "Wole Soyinka a reçu le prix Nobel de littérature en 1986.",
+    "savaisTu": "L’Égyptien Naguib Mahfouz l’a reçu en 1988.",
+    "source": "Fondation Nobel",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0163",
+    "niveau": "sage-de-la-cite",
+    "domaine": "afrique",
+    "theme": "histoire",
+    "question": "Qui fut la première femme élue présidente d’un pays africain ?",
+    "choix": [
+      "Ellen Johnson Sirleaf",
+      "Joyce Banda",
+      "Sahle-Work Zewde",
+      "Samia Suluhu Hassan"
+    ],
+    "bonneReponse": 0,
+    "indice": "Elle a dirigé le Liberia, voisin de la Guinée.",
+    "commentaire": "Ellen Johnson Sirleaf a été élue en 2005 et a pris ses fonctions en 2006.",
+    "savaisTu": "Elle a reçu le prix Nobel de la paix en 2011.",
+    "source": "Wikipédia « Ellen Johnson Sirleaf »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0164",
+    "niveau": "sage-de-la-cite",
+    "domaine": "afrique",
+    "theme": "histoire",
+    "question": "Quel texte de l’empire du Mali est présenté comme l’une des plus anciennes déclarations de droits ?",
+    "choix": [
+      "La Charte de l’Atlantique",
+      "Le Code Noir",
+      "La Charte du Manden (Kurukan Fuga)",
+      "La Charte de Banjul"
+    ],
+    "bonneReponse": 2,
+    "indice": "Elle aurait été proclamée sous Soundiata Keïta.",
+    "commentaire": "La Charte du Manden est inscrite au patrimoine immatériel de l’UNESCO.",
+    "savaisTu": "Sa tradition orale est transmise par les griots.",
+    "source": "UNESCO « Charte du Manden »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0165",
+    "niveau": "sage-de-la-cite",
+    "domaine": "afrique",
+    "theme": "economie-et-institutions",
+    "question": "Que désigne le sigle ZLECAf ?",
+    "choix": [
+      "La Zone de lutte contre le changement climatique en Afrique",
+      "La Zone libre des États de la côte africaine",
+      "La Zone de l’énergie et du climat africain",
+      "La Zone de libre-échange continentale africaine"
+    ],
+    "bonneReponse": 3,
+    "indice": "Elle concerne le commerce entre pays africains.",
+    "commentaire": "La ZLECAf vise à créer un grand marché commun à l’échelle du continent.",
+    "savaisTu": "Son secrétariat est installé à Accra, au Ghana.",
+    "source": "Union africaine, site officiel",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0166",
+    "niveau": "sage-de-la-cite",
+    "domaine": "afrique",
+    "theme": "sciences-et-decouvertes",
+    "question": "Quel grand barrage a été construit sur le Nil en Égypte dans les années 1960 ?",
+    "choix": [
+      "Le haut barrage d’Assouan",
+      "Le barrage d’Inga",
+      "Le barrage de Kariba",
+      "Le barrage d’Akosombo"
+    ],
+    "bonneReponse": 0,
+    "indice": "Il porte le nom d’une ville du sud de l’Égypte.",
+    "commentaire": "Le haut barrage d’Assouan a créé le lac Nasser.",
+    "savaisTu": "Des temples, dont Abou Simbel, ont été déplacés pour ne pas être engloutis.",
+    "source": "Wikipédia « Haut barrage d’Assouan »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0167",
+    "niveau": "sage-de-la-cite",
+    "domaine": "afrique",
+    "theme": "histoire",
+    "question": "Dans quel pays a eu lieu la révolte des Mau Mau contre la colonisation britannique ?",
+    "choix": [
+      "L’Ouganda",
+      "Le Kenya",
+      "La Tanzanie",
+      "Le Zimbabwe"
+    ],
+    "bonneReponse": 1,
+    "indice": "Sa capitale est Nairobi.",
+    "commentaire": "La révolte des Mau Mau a eu lieu dans les années 1950.",
+    "savaisTu": "Le Kenya est devenu indépendant en 1963.",
+    "source": "Wikipédia « Révolte des Mau Mau »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0168",
+    "niveau": "sage-de-la-cite",
+    "domaine": "afrique",
+    "theme": "geographie",
+    "question": "Quel grand fleuve africain traverse deux fois l’équateur ?",
+    "choix": [
+      "Le Congo",
+      "Le Nil",
+      "Le Niger",
+      "Le Zambèze"
+    ],
+    "bonneReponse": 0,
+    "indice": "Il a donné son nom à deux pays.",
+    "commentaire": "Le fleuve Congo coupe l’équateur deux fois dans sa course.",
+    "savaisTu": "C’est le fleuve le plus profond du monde.",
+    "source": "Wikipédia « Congo (fleuve) »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0169",
+    "niveau": "sage-de-la-cite",
+    "domaine": "afrique",
+    "theme": "geographie",
+    "question": "Lequel de ces pays ne borde PAS le lac Tchad ?",
+    "choix": [
+      "Le Mali",
+      "Le Cameroun",
+      "Le Niger",
+      "Le Nigeria"
+    ],
+    "bonneReponse": 0,
+    "indice": "Le lac Tchad est loin à l’est de ce pays.",
+    "commentaire": "Le lac Tchad est partagé par le Tchad, le Cameroun, le Niger et le Nigeria.",
+    "savaisTu": "Le lac Tchad a perdu une grande partie de sa surface depuis les années 1960.",
+    "source": "Wikipédia « Lac Tchad »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0170",
+    "niveau": "sage-de-la-cite",
+    "domaine": "afrique",
+    "theme": "histoire",
+    "question": "Dans quel pays actuel se trouve Mbanza Kongo, ancienne capitale du royaume Kongo ?",
+    "choix": [
+      "La RD Congo",
+      "L’Angola",
+      "Le Congo",
+      "Le Gabon"
+    ],
+    "bonneReponse": 1,
+    "indice": "Ce pays fut une colonie portugaise.",
+    "commentaire": "Mbanza Kongo est inscrite au patrimoine mondial de l’UNESCO.",
+    "savaisTu": "Le royaume Kongo entretenait des relations avec le Portugal dès le XVe siècle.",
+    "source": "UNESCO « Mbanza Kongo »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0171",
+    "niveau": "sage-de-la-cite",
+    "domaine": "afrique",
+    "theme": "histoire",
+    "question": "Dans quel pays se trouvent les grandes stèles de l’ancien royaume d’Aksoum ?",
+    "choix": [
+      "L’Égypte",
+      "Le Soudan",
+      "Le Yémen",
+      "L’Éthiopie"
+    ],
+    "bonneReponse": 3,
+    "indice": "Ce pays n’a jamais été colonisé durablement.",
+    "commentaire": "Les stèles d’Aksoum sont des monuments de granit de plus de 20 m.",
+    "savaisTu": "Une stèle emportée en Italie a été rendue à l’Éthiopie en 2005.",
+    "source": "UNESCO « Aksoum »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0172",
+    "niveau": "sage-de-la-cite",
+    "domaine": "afrique",
+    "theme": "histoire",
+    "question": "Quel pays compte plus de pyramides antiques que l’Égypte ?",
+    "choix": [
+      "Le Soudan",
+      "La Libye",
+      "Le Tchad",
+      "Le Maroc"
+    ],
+    "bonneReponse": 0,
+    "indice": "Il se trouve au sud de l’Égypte.",
+    "commentaire": "Les pyramides de Méroé et de Nubie sont plus nombreuses que celles d’Égypte.",
+    "savaisTu": "Elles ont été bâties par les rois de Koush.",
+    "source": "UNESCO « Sites archéologiques de l’île de Méroé »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0173",
+    "niveau": "sage-de-la-cite",
+    "domaine": "afrique",
+    "theme": "sport",
+    "question": "Quel pays a remporté le plus grand nombre de Coupes d’Afrique des nations de football ?",
+    "choix": [
+      "Le Cameroun",
+      "Le Ghana",
+      "Le Nigeria",
+      "L’Égypte"
+    ],
+    "bonneReponse": 3,
+    "indice": "Les Pharaons.",
+    "commentaire": "L’Égypte détient le record de victoires en Coupe d’Afrique des nations.",
+    "savaisTu": "La Guinée a terminé deuxième de la CAN 1976.",
+    "source": "CAF, palmarès officiel",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0174",
+    "niveau": "sage-de-la-cite",
+    "domaine": "afrique",
+    "theme": "histoire",
+    "question": "Quel Ghanéen fut secrétaire général de l’ONU de 1997 à 2006 ?",
+    "choix": [
+      "Boutros Boutros-Ghali",
+      "Kofi Annan",
+      "Kwame Nkrumah",
+      "Jerry Rawlings"
+    ],
+    "bonneReponse": 1,
+    "indice": "Il a reçu le prix Nobel de la paix en 2001.",
+    "commentaire": "Kofi Annan fut le premier secrétaire général issu d’Afrique subsaharienne.",
+    "savaisTu": "L’Égyptien Boutros Boutros-Ghali l’avait précédé.",
+    "source": "Nations unies, site officiel",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0175",
+    "niveau": "sage-de-la-cite",
+    "domaine": "afrique",
+    "theme": "culture-et-patrimoine",
+    "question": "Quelle chanteuse sud-africaine, surnommée « Mama Africa », a vécu en exil en Guinée ?",
+    "choix": [
+      "Brenda Fassie",
+      "Angélique Kidjo",
+      "Miriam Makeba",
+      "Oumou Sangaré"
+    ],
+    "bonneReponse": 2,
+    "indice": "Elle a chanté « Pata Pata ».",
+    "commentaire": "Miriam Makeba a vécu en Guinée à partir de la fin des années 1960.",
+    "savaisTu": "Elle a représenté la Guinée auprès des Nations unies.",
+    "source": "Wikipédia « Miriam Makeba »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0176",
+    "niveau": "sage-de-la-cite",
+    "domaine": "afrique",
+    "theme": "geographie",
+    "question": "Quel fleuve marque la frontière entre le Sénégal et la Mauritanie ?",
+    "choix": [
+      "Le fleuve Gambie",
+      "Le fleuve Sénégal",
+      "Le Niger",
+      "La Casamance"
+    ],
+    "bonneReponse": 1,
+    "indice": "Il porte le nom d’un des deux pays.",
+    "commentaire": "Le fleuve Sénégal sépare le Sénégal de la Mauritanie.",
+    "savaisTu": "Sa branche principale, le Bafing, naît en Guinée.",
+    "source": "Wikipédia « Sénégal (fleuve) »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0177",
+    "niveau": "sage-de-la-cite",
+    "domaine": "monde",
+    "theme": "sciences-et-decouvertes",
+    "question": "Quel savant a proposé la théorie de l’évolution des espèces par la sélection naturelle ?",
+    "choix": [
+      "Isaac Newton",
+      "Charles Darwin",
+      "Louis Pasteur",
+      "Galilée"
+    ],
+    "bonneReponse": 1,
+    "indice": "Il a voyagé aux îles Galápagos.",
+    "commentaire": "Darwin a publié « De l’origine des espèces » en 1859.",
+    "savaisTu": "Ses observations des pinsons des Galápagos l’ont inspiré.",
+    "source": "Wikipédia « Charles Darwin »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0178",
+    "niveau": "sage-de-la-cite",
+    "domaine": "monde",
+    "theme": "sciences-et-decouvertes",
+    "question": "Quel physicien a formulé la théorie de la relativité ?",
+    "choix": [
+      "Albert Einstein",
+      "Isaac Newton",
+      "Marie Curie",
+      "Niels Bohr"
+    ],
+    "bonneReponse": 0,
+    "indice": "Sa formule la plus célèbre est E = mc².",
+    "commentaire": "Einstein a publié la relativité restreinte en 1905.",
+    "savaisTu": "Il a reçu le prix Nobel de physique en 1921.",
+    "source": "Wikipédia « Albert Einstein »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0179",
+    "niveau": "sage-de-la-cite",
+    "domaine": "monde",
+    "theme": "sciences-et-decouvertes",
+    "question": "Quelle scientifique a reçu deux prix Nobel dans deux sciences différentes ?",
+    "choix": [
+      "Marie Curie",
+      "Rosalind Franklin",
+      "Ada Lovelace",
+      "Dorothy Hodgkin"
+    ],
+    "bonneReponse": 0,
+    "indice": "Elle a découvert le radium.",
+    "commentaire": "Marie Curie a reçu le Nobel de physique en 1903 et de chimie en 1911.",
+    "savaisTu": "Elle fut la première femme à recevoir un prix Nobel.",
+    "source": "Fondation Nobel",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0180",
+    "niveau": "sage-de-la-cite",
+    "domaine": "monde",
+    "theme": "histoire",
+    "question": "Dans quel pays a commencé la révolution industrielle au XVIIIe siècle ?",
+    "choix": [
+      "La France",
+      "Le Royaume-Uni",
+      "L’Allemagne",
+      "Les États-Unis"
+    ],
+    "bonneReponse": 1,
+    "indice": "La machine à vapeur y a été perfectionnée.",
+    "commentaire": "La révolution industrielle a commencé en Grande-Bretagne vers 1760.",
+    "savaisTu": "Le charbon et le coton en étaient les moteurs.",
+    "source": "Wikipédia « Révolution industrielle »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0181",
+    "niveau": "sage-de-la-cite",
+    "domaine": "monde",
+    "theme": "geographie",
+    "question": "Quelle est la plus grande forêt tropicale du monde ?",
+    "choix": [
+      "L’Amazonie",
+      "Le bassin du Congo",
+      "Bornéo",
+      "La forêt de Guinée"
+    ],
+    "bonneReponse": 0,
+    "indice": "Elle se trouve en Amérique du Sud.",
+    "commentaire": "L’Amazonie s’étend surtout au Brésil.",
+    "savaisTu": "Le bassin du Congo est la deuxième plus grande forêt tropicale.",
+    "source": "Wikipédia « Forêt amazonienne »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0182",
+    "niveau": "sage-de-la-cite",
+    "domaine": "monde",
+    "theme": "economie-et-institutions",
+    "question": "Quelle monnaie a été lancée par une partie de l’Union européenne en 1999 ?",
+    "choix": [
+      "Le franc",
+      "Le mark",
+      "L’euro",
+      "La livre"
+    ],
+    "bonneReponse": 2,
+    "indice": "Les pièces et billets sont arrivés en 2002.",
+    "commentaire": "L’euro existe sous forme de billets et de pièces depuis 2002.",
+    "savaisTu": "Le franc CFA a été rattaché à l’euro à sa création.",
+    "source": "Banque centrale européenne",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0183",
+    "niveau": "sage-de-la-cite",
+    "domaine": "monde",
+    "theme": "geographie",
+    "question": "Quel est le pays le plus peuplé du monde ?",
+    "choix": [
+      "La Chine",
+      "Les États-Unis",
+      "L’Indonésie",
+      "L’Inde"
+    ],
+    "bonneReponse": 3,
+    "indice": "Il a dépassé son voisin vers 2023.",
+    "commentaire": "L’Inde est devenue le pays le plus peuplé du monde vers 2023.",
+    "savaisTu": "Elle compte plus de 1,4 milliard d’habitants.",
+    "source": "Nations unies, World Population Prospects",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0184",
+    "niveau": "sage-de-la-cite",
+    "domaine": "monde",
+    "theme": "geographie",
+    "question": "Quel est le plus petit État du monde ?",
+    "choix": [
+      "Monaco",
+      "Saint-Marin",
+      "Nauru",
+      "Le Vatican"
+    ],
+    "bonneReponse": 3,
+    "indice": "Il se trouve à l’intérieur de Rome.",
+    "commentaire": "Le Vatican mesure moins d’un demi-kilomètre carré.",
+    "savaisTu": "C’est le siège de l’Église catholique.",
+    "source": "Wikipédia « Vatican »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0185",
+    "niveau": "sage-de-la-cite",
+    "domaine": "monde",
+    "theme": "geographie",
+    "question": "Quelle est la capitale du Brésil ?",
+    "choix": [
+      "Rio de Janeiro",
+      "São Paulo",
+      "Salvador",
+      "Brasília"
+    ],
+    "bonneReponse": 3,
+    "indice": "Ce n’est ni la plus grande ville ni la plus célèbre.",
+    "commentaire": "Brasília est la capitale du Brésil depuis 1960.",
+    "savaisTu": "Elle a été construite en quelques années au centre du pays.",
+    "source": "Wikipédia « Brasília »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0186",
+    "niveau": "sage-de-la-cite",
+    "domaine": "monde",
+    "theme": "geographie",
+    "question": "Quels océans le canal de Panama relie-t-il ?",
+    "choix": [
+      "L’Atlantique et l’Indien",
+      "Le Pacifique et l’Indien",
+      "L’Atlantique et le Pacifique",
+      "L’Arctique et l’Atlantique"
+    ],
+    "bonneReponse": 2,
+    "indice": "Il traverse l’Amérique centrale.",
+    "commentaire": "Le canal de Panama a été ouvert en 1914.",
+    "savaisTu": "Il évite aux navires de contourner l’Amérique du Sud.",
+    "source": "Wikipédia « Canal de Panama »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0187",
+    "niveau": "sage-de-la-cite",
+    "domaine": "monde",
+    "theme": "sciences-et-decouvertes",
+    "question": "Dans quelle ville a été signé l’accord mondial sur le climat de 2015 ?",
+    "choix": [
+      "Kyoto",
+      "Rio de Janeiro",
+      "Paris",
+      "Copenhague"
+    ],
+    "bonneReponse": 2,
+    "indice": "C’était lors de la COP21.",
+    "commentaire": "L’accord de Paris vise à limiter le réchauffement bien en dessous de 2 °C.",
+    "savaisTu": "Le protocole de Kyoto, plus ancien, datait de 1997.",
+    "source": "Nations unies, CCNUCC",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0188",
+    "niveau": "sage-de-la-cite",
+    "domaine": "monde",
+    "theme": "sciences-et-decouvertes",
+    "question": "Qui a inventé le World Wide Web ?",
+    "choix": [
+      "Tim Berners-Lee",
+      "Bill Gates",
+      "Steve Jobs",
+      "Mark Zuckerberg"
+    ],
+    "bonneReponse": 0,
+    "indice": "Il travaillait au CERN, en Suisse.",
+    "commentaire": "Tim Berners-Lee a inventé le Web en 1989.",
+    "savaisTu": "Il a choisi de ne pas breveter son invention.",
+    "source": "CERN, site officiel",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0189",
+    "niveau": "sage-de-la-cite",
+    "domaine": "monde",
+    "theme": "sciences-et-decouvertes",
+    "question": "Qui fut le premier humain à voyager dans l’espace, en 1961 ?",
+    "choix": [
+      "Youri Gagarine",
+      "Neil Armstrong",
+      "John Glenn",
+      "Valentina Terechkova"
+    ],
+    "bonneReponse": 0,
+    "indice": "Il était soviétique.",
+    "commentaire": "Youri Gagarine a fait le tour de la Terre le 12 avril 1961.",
+    "savaisTu": "Valentina Terechkova fut la première femme dans l’espace, en 1963.",
+    "source": "Wikipédia « Youri Gagarine »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0190",
+    "niveau": "sage-de-la-cite",
+    "domaine": "monde",
+    "theme": "histoire",
+    "question": "Quels pays s’opposaient pendant la guerre froide ?",
+    "choix": [
+      "La France et l’Allemagne",
+      "La Chine et le Japon",
+      "Le Royaume-Uni et l’Inde",
+      "Les États-Unis et l’URSS"
+    ],
+    "bonneReponse": 3,
+    "indice": "Deux superpuissances après 1945.",
+    "commentaire": "La guerre froide a opposé les États-Unis et l’URSS de 1947 à 1991.",
+    "savaisTu": "Plusieurs pays africains, dont la Guinée, ont rejoint le mouvement des non-alignés.",
+    "source": "Wikipédia « Guerre froide »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0191",
+    "niveau": "sage-de-la-cite",
+    "domaine": "monde",
+    "theme": "economie-et-institutions",
+    "question": "Dans quelle ville se trouve le siège de l’Organisation mondiale de la santé ?",
+    "choix": [
+      "New York",
+      "Genève",
+      "Paris",
+      "Nairobi"
+    ],
+    "bonneReponse": 1,
+    "indice": "C’est une ville suisse.",
+    "commentaire": "L’OMS a son siège à Genève depuis 1948.",
+    "savaisTu": "Nairobi accueille le Programme des Nations unies pour l’environnement.",
+    "source": "OMS, site officiel",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0192",
+    "niveau": "sage-de-la-cite",
+    "domaine": "monde",
+    "theme": "sport",
+    "question": "Dans quelle ville ont eu lieu les premiers Jeux olympiques modernes, en 1896 ?",
+    "choix": [
+      "Paris",
+      "Athènes",
+      "Londres",
+      "Rome"
+    ],
+    "bonneReponse": 1,
+    "indice": "C’est la capitale de la Grèce.",
+    "commentaire": "Les premiers Jeux modernes ont eu lieu à Athènes en 1896.",
+    "savaisTu": "Ils ont été relancés à l’initiative de Pierre de Coubertin.",
+    "source": "Comité international olympique",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0193",
+    "niveau": "sage-de-la-cite",
+    "domaine": "monde",
+    "theme": "sciences-et-decouvertes",
+    "question": "Quel savant a formulé la loi de la gravitation universelle ?",
+    "choix": [
+      "Albert Einstein",
+      "Galilée",
+      "Copernic",
+      "Isaac Newton"
+    ],
+    "bonneReponse": 3,
+    "indice": "Une pomme serait à l’origine de son idée.",
+    "commentaire": "Newton a publié la loi de la gravitation en 1687.",
+    "savaisTu": "La légende de la pomme est sans doute embellie.",
+    "source": "Wikipédia « Isaac Newton »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0194",
+    "niveau": "sage-de-la-cite",
+    "domaine": "monde",
+    "theme": "culture-et-patrimoine",
+    "question": "Quelle langue compte le plus de locuteurs natifs dans le monde ?",
+    "choix": [
+      "L’anglais",
+      "L’espagnol",
+      "Le mandarin",
+      "L’arabe"
+    ],
+    "bonneReponse": 2,
+    "indice": "On la parle surtout en Chine.",
+    "commentaire": "Le mandarin est la langue maternelle la plus répandue.",
+    "savaisTu": "L’anglais compte plus de locuteurs au total, en ajoutant ceux qui l’ont appris.",
+    "source": "Ethnologue",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0195",
+    "niveau": "sage-de-la-cite",
+    "domaine": "monde",
+    "theme": "geographie",
+    "question": "Quel continent compte le plus grand nombre de pays ?",
+    "choix": [
+      "L’Asie",
+      "L’Europe",
+      "L’Amérique",
+      "L’Afrique"
+    ],
+    "bonneReponse": 3,
+    "indice": "C’est notre continent.",
+    "commentaire": "L’Afrique compte 54 États membres de l’ONU.",
+    "savaisTu": "Le Soudan du Sud, indépendant en 2011, est le plus récent.",
+    "source": "Nations unies",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0196",
+    "niveau": "sage-de-la-cite",
+    "domaine": "monde",
+    "theme": "culture-et-patrimoine",
+    "question": "Quel écrivain anglais a écrit « Roméo et Juliette » ?",
+    "choix": [
+      "Charles Dickens",
+      "Victor Hugo",
+      "Molière",
+      "William Shakespeare"
+    ],
+    "bonneReponse": 3,
+    "indice": "Il a aussi écrit « Hamlet ».",
+    "commentaire": "Shakespeare a écrit « Roméo et Juliette » à la fin du XVIe siècle.",
+    "savaisTu": "Ses pièces sont traduites dans presque toutes les langues.",
+    "source": "Wikipédia « William Shakespeare »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0197",
+    "niveau": "sage-de-la-cite",
+    "domaine": "monde",
+    "theme": "culture-et-patrimoine",
+    "question": "Quel peintre a réalisé le tableau « Guernica » ?",
+    "choix": [
+      "Vincent van Gogh",
+      "Claude Monet",
+      "Pablo Picasso",
+      "Salvador Dalí"
+    ],
+    "bonneReponse": 2,
+    "indice": "Il était espagnol.",
+    "commentaire": "Picasso a peint « Guernica » en 1937, en réaction à un bombardement.",
+    "savaisTu": "Picasso s’est beaucoup inspiré des masques africains.",
+    "source": "Wikipédia « Guernica (tableau) »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0198",
+    "niveau": "sage-de-la-cite",
+    "domaine": "monde",
+    "theme": "histoire",
+    "question": "En quelle année a eu lieu la révolution russe ?",
+    "choix": [
+      "1905",
+      "1922",
+      "1917",
+      "1945"
+    ],
+    "bonneReponse": 2,
+    "indice": "Pendant la Première Guerre mondiale.",
+    "commentaire": "La révolution de 1917 a renversé le tsar et porté les bolcheviks au pouvoir.",
+    "savaisTu": "L’URSS a été créée en 1922.",
+    "source": "Wikipédia « Révolution russe »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0199",
+    "niveau": "sage-de-la-cite",
+    "domaine": "monde",
+    "theme": "histoire",
+    "question": "Quelle ville japonaise a été frappée par la première bombe atomique, en 1945 ?",
+    "choix": [
+      "Tokyo",
+      "Kyoto",
+      "Hiroshima",
+      "Osaka"
+    ],
+    "bonneReponse": 2,
+    "indice": "Nagasaki a été frappée trois jours plus tard.",
+    "commentaire": "Hiroshima a été bombardée le 6 août 1945.",
+    "savaisTu": "Le dôme de Genbaku est inscrit au patrimoine mondial comme mémorial de la paix.",
+    "source": "UNESCO « Mémorial de la paix d’Hiroshima »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0200",
+    "niveau": "sage-de-la-cite",
+    "domaine": "monde",
+    "theme": "sciences-et-decouvertes",
+    "question": "Quel gaz les plantes absorbent-elles pour réaliser la photosynthèse ?",
+    "choix": [
+      "L’oxygène",
+      "Le dioxyde de carbone",
+      "L’azote",
+      "L’hélium"
+    ],
+    "bonneReponse": 1,
+    "indice": "C’est aussi le gaz que nous rejetons en respirant.",
+    "commentaire": "Les plantes absorbent le CO₂ et rejettent de l’oxygène.",
+    "savaisTu": "Les forêts guinéennes aident ainsi à limiter le réchauffement climatique.",
+    "source": "Wikipédia « Photosynthèse »",
+    "statut": "a-valider",
+    "valideePar": ""
+  }
+]

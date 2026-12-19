@@ -1,0 +1,802 @@
+[
+  {
+    "id": "QGN-0001",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "economie-et-institutions",
+    "question": "Quelle est la capitale de la République de Guinée ?",
+    "choix": [
+      "Kindia",
+      "Conakry",
+      "Labé",
+      "Kankan"
+    ],
+    "bonneReponse": 1,
+    "indice": "C’est une ville portuaire au bord de l’océan.",
+    "commentaire": "Conakry est la capitale politique, économique et administrative.",
+    "savaisTu": "Son centre historique est situé sur la presqu’île de Kaloum.",
+    "source": "Wikipédia « Conakry »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0002",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "histoire",
+    "question": "En quelle année la Guinée a-t-elle obtenu son indépendance ?",
+    "choix": [
+      "1958",
+      "1956",
+      "1960",
+      "1962"
+    ],
+    "bonneReponse": 0,
+    "indice": "C’est l’année du référendum proposé par le général de Gaulle.",
+    "commentaire": "Indépendance proclamée le 2 octobre 1958.",
+    "savaisTu": "La Guinée fut le seul territoire d’Afrique francophone à voter « non » au référendum du 28 septembre 1958.",
+    "source": "Wikipédia « Référendum de 1958 en Guinée »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0003",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "economie-et-institutions",
+    "question": "Quelle est la langue officielle de la Guinée ?",
+    "choix": [
+      "Le soussou",
+      "Le pular",
+      "Le maninka",
+      "Le français"
+    ],
+    "bonneReponse": 3,
+    "indice": "C’est une langue héritée de la période coloniale.",
+    "commentaire": "Le français est la langue officielle.",
+    "savaisTu": "La Guinée compte aussi plusieurs langues nationales, dont le soussou, le pular et le maninka.",
+    "source": "Constitution guinéenne",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0004",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "economie-et-institutions",
+    "question": "Quelle est la monnaie officielle de la Guinée ?",
+    "choix": [
+      "Le franc CFA",
+      "Le dollar",
+      "Le franc guinéen",
+      "L’euro"
+    ],
+    "bonneReponse": 2,
+    "indice": "La Guinée n’utilise pas la monnaie de ses voisins de l’UEMOA.",
+    "commentaire": "La monnaie nationale est le franc guinéen.",
+    "savaisTu": "Son code international est GNF.",
+    "source": "Banque centrale de la République de Guinée",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0005",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "geographie",
+    "question": "Quel océan borde la Guinée ?",
+    "choix": [
+      "L’océan Indien",
+      "L’océan Arctique",
+      "L’océan Atlantique",
+      "L’océan Pacifique"
+    ],
+    "bonneReponse": 2,
+    "indice": "C’est l’océan qui sépare l’Afrique de l’Amérique.",
+    "commentaire": "La Guinée possède une façade maritime sur l’Atlantique.",
+    "savaisTu": "Le littoral guinéen mesure un peu plus de 300 km.",
+    "source": "Wikipédia « Géographie de la Guinée »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0006",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "geographie",
+    "question": "Combien de régions naturelles compte la Guinée ?",
+    "choix": [
+      "4",
+      "2",
+      "3",
+      "8"
+    ],
+    "bonneReponse": 0,
+    "indice": "Basse, Moyenne, Haute… et une quatrième couverte de forêts.",
+    "commentaire": "La Guinée compte quatre régions naturelles.",
+    "savaisTu": "Basse-Guinée, Moyenne-Guinée, Haute-Guinée et Guinée forestière.",
+    "source": "Wikipédia « Géographie de la Guinée »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0007",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "histoire",
+    "question": "Qui est devenu le premier président de la Guinée indépendante ?",
+    "choix": [
+      "Lansana Conté",
+      "Ahmed Sékou Touré",
+      "Alpha Condé",
+      "Mamadi Doumbouya"
+    ],
+    "bonneReponse": 1,
+    "indice": "Il dirigeait le Parti démocratique de Guinée.",
+    "commentaire": "Ahmed Sékou Touré est le premier président de la Guinée.",
+    "savaisTu": "Il a dirigé le pays de 1958 à sa mort en 1984.",
+    "source": "Wikipédia « Ahmed Sékou Touré »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0008",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "geographie",
+    "question": "Quel pays est voisin de la Guinée ?",
+    "choix": [
+      "Le Sénégal",
+      "Le Maroc",
+      "L’Égypte",
+      "L’Afrique du Sud"
+    ],
+    "bonneReponse": 0,
+    "indice": "Sa capitale est Dakar.",
+    "commentaire": "Le Sénégal est un pays voisin de la Guinée, au nord.",
+    "savaisTu": "La Guinée partage ses frontières avec six pays.",
+    "source": "Wikipédia « Guinée »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0009",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "economie-et-institutions",
+    "question": "Quelle est la devise de la République de Guinée ?",
+    "choix": [
+      "Liberté, Égalité, Fraternité",
+      "Travail, Justice, Solidarité",
+      "Unité, Travail, Progrès",
+      "Un peuple, un but, une foi"
+    ],
+    "bonneReponse": 1,
+    "indice": "Chacun des trois mots correspond à une couleur du drapeau.",
+    "commentaire": "La devise nationale est « Travail, Justice, Solidarité ».",
+    "savaisTu": "« Un peuple, un but, une foi » est la devise du Sénégal et du Mali.",
+    "source": "Constitution guinéenne",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0010",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "economie-et-institutions",
+    "question": "Dans quel ordre apparaissent les couleurs du drapeau guinéen, de gauche à droite ?",
+    "choix": [
+      "Rouge, jaune, vert",
+      "Vert, jaune, rouge",
+      "Rouge, blanc, vert",
+      "Jaune, rouge, vert"
+    ],
+    "bonneReponse": 0,
+    "indice": "Il commence par la couleur du sang.",
+    "commentaire": "Le drapeau guinéen est rouge, jaune et vert, en bandes verticales.",
+    "savaisTu": "Le drapeau du Mali utilise les mêmes couleurs dans l’ordre inverse.",
+    "source": "Constitution guinéenne",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0011",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "culture-et-patrimoine",
+    "question": "Comment s’appelle l’hymne national de la Guinée ?",
+    "choix": [
+      "L’Abidjanaise",
+      "Pincez tous vos koras, frappez les balafons",
+      "Le Mali",
+      "Liberté"
+    ],
+    "bonneReponse": 3,
+    "indice": "C’est un seul mot, une grande valeur de l’indépendance.",
+    "commentaire": "L’hymne national de la Guinée s’intitule « Liberté ».",
+    "savaisTu": "Sa mélodie s’inspire d’un chant traditionnel dédié à Alfa Yaya.",
+    "source": "Wikipédia « Liberté (hymne) »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0012",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "geographie",
+    "question": "Quel massif montagneux occupe la Moyenne-Guinée ?",
+    "choix": [
+      "L’Atlas",
+      "Le Fouta Djallon",
+      "Le Hoggar",
+      "Le Kilimandjaro"
+    ],
+    "bonneReponse": 1,
+    "indice": "Son nom évoque le peuple peul (Fouta).",
+    "commentaire": "Le Fouta Djallon est le grand plateau de Moyenne-Guinée.",
+    "savaisTu": "On le surnomme le « château d’eau de l’Afrique de l’Ouest ».",
+    "source": "Wikipédia « Fouta-Djalon »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0013",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "geographie",
+    "question": "Quel grand fleuve d’Afrique de l’Ouest prend sa source en Guinée ?",
+    "choix": [
+      "Le Nil",
+      "Le Congo",
+      "Le Zambèze",
+      "Le Niger"
+    ],
+    "bonneReponse": 3,
+    "indice": "Il a donné son nom à deux pays africains.",
+    "commentaire": "Le fleuve Niger prend sa source en Guinée, près de la frontière avec la Sierra Leone.",
+    "savaisTu": "Le Niger traverse ensuite le Mali, le Niger et le Nigeria.",
+    "source": "Wikipédia « Niger (fleuve) »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0014",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "geographie",
+    "question": "Quel est le point culminant de la Guinée ?",
+    "choix": [
+      "Le mont Kakoulima",
+      "Le mont Loura",
+      "Le mont Nimba",
+      "Le mont Gangan"
+    ],
+    "bonneReponse": 2,
+    "indice": "Il se trouve en Guinée forestière, à la frontière ivoirienne.",
+    "commentaire": "Le mont Nimba culmine à environ 1 750 m.",
+    "savaisTu": "Il est classé au patrimoine mondial de l’UNESCO.",
+    "source": "Wikipédia « Mont Nimba »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0015",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "geographie",
+    "question": "Dans quelle région naturelle se trouve la ville de Labé ?",
+    "choix": [
+      "La Basse-Guinée",
+      "La Haute-Guinée",
+      "La Moyenne-Guinée",
+      "La Guinée forestière"
+    ],
+    "bonneReponse": 2,
+    "indice": "C’est la région du Fouta Djallon.",
+    "commentaire": "Labé est la principale ville de Moyenne-Guinée.",
+    "savaisTu": "Labé fut l’une des grandes provinces de l’ancien État du Fouta-Djallon.",
+    "source": "Wikipédia « Labé »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0016",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "geographie",
+    "question": "Dans quelle région naturelle se trouve la ville de Kankan ?",
+    "choix": [
+      "La Basse-Guinée",
+      "La Haute-Guinée",
+      "La Moyenne-Guinée",
+      "La Guinée forestière"
+    ],
+    "bonneReponse": 1,
+    "indice": "C’est la région des savanes, à l’est.",
+    "commentaire": "Kankan est la principale ville de Haute-Guinée.",
+    "savaisTu": "Kankan est traversée par le Milo, un affluent du Niger.",
+    "source": "Wikipédia « Kankan »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0017",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "geographie",
+    "question": "Dans quelle région naturelle se trouve la ville de N’Zérékoré ?",
+    "choix": [
+      "La Basse-Guinée",
+      "La Guinée forestière",
+      "La Moyenne-Guinée",
+      "La Haute-Guinée"
+    ],
+    "bonneReponse": 1,
+    "indice": "C’est la région la plus boisée du pays.",
+    "commentaire": "N’Zérékoré est la principale ville de Guinée forestière.",
+    "savaisTu": "Elle se trouve près des frontières du Liberia et de la Côte d’Ivoire.",
+    "source": "Wikipédia « Nzérékoré »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0018",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "geographie",
+    "question": "Dans quelle région naturelle se trouve la ville de Kindia ?",
+    "choix": [
+      "La Moyenne-Guinée",
+      "La Haute-Guinée",
+      "La Basse-Guinée",
+      "La Guinée forestière"
+    ],
+    "bonneReponse": 2,
+    "indice": "C’est la région côtière, autour de Conakry.",
+    "commentaire": "Kindia se trouve en Basse-Guinée, à l’est de Conakry.",
+    "savaisTu": "Kindia est réputée pour ses fruits, notamment les mangues et les agrumes.",
+    "source": "Wikipédia « Kindia »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0019",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "economie-et-institutions",
+    "question": "Quel minerai est surtout exploité dans la région de Boké ?",
+    "choix": [
+      "L’or",
+      "Le pétrole",
+      "La bauxite",
+      "Le diamant"
+    ],
+    "bonneReponse": 2,
+    "indice": "C’est une roche rougeâtre.",
+    "commentaire": "La région de Boké est le grand centre d’extraction de bauxite.",
+    "savaisTu": "La Guinée possède les plus grandes réserves de bauxite au monde.",
+    "source": "USGS, Mineral Commodity Summaries (bauxite)",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0020",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "sciences-et-decouvertes",
+    "question": "Quel métal fabrique-t-on à partir de la bauxite ?",
+    "choix": [
+      "L’aluminium",
+      "Le fer",
+      "Le cuivre",
+      "L’or"
+    ],
+    "bonneReponse": 0,
+    "indice": "On l’utilise pour les canettes et le papier d’emballage.",
+    "commentaire": "La bauxite est transformée en alumine, puis en aluminium.",
+    "savaisTu": "L’aluminium est léger et ne rouille pas.",
+    "source": "Wikipédia « Bauxite »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0021",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "culture-et-patrimoine",
+    "question": "Quel instrument est fait de lames de bois posées sur des calebasses ?",
+    "choix": [
+      "La kora",
+      "Le djembé",
+      "Le violon",
+      "Le balafon"
+    ],
+    "bonneReponse": 3,
+    "indice": "On le frappe avec deux baguettes.",
+    "commentaire": "Le balafon est un xylophone traditionnel d’Afrique de l’Ouest.",
+    "savaisTu": "Le Sosso-Bala, un balafon sacré, est conservé à Niagassola en Guinée.",
+    "source": "UNESCO « Espace culturel du Sosso-Bala »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0022",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "culture-et-patrimoine",
+    "question": "Le djembé est un instrument de quelle famille ?",
+    "choix": [
+      "Un instrument à cordes",
+      "Un tambour",
+      "Une flûte",
+      "Un xylophone"
+    ],
+    "bonneReponse": 1,
+    "indice": "On en joue avec les mains.",
+    "commentaire": "Le djembé est un tambour en forme de calice, tendu d’une peau.",
+    "savaisTu": "La Guinée est réputée pour ses grands joueurs de djembé.",
+    "source": "Wikipédia « Djembé »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0023",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "culture-et-patrimoine",
+    "question": "Combien de cordes compte traditionnellement la kora ?",
+    "choix": [
+      "6",
+      "12",
+      "40",
+      "21"
+    ],
+    "bonneReponse": 3,
+    "indice": "C’est un peu plus de vingt.",
+    "commentaire": "La kora traditionnelle compte 21 cordes.",
+    "savaisTu": "La kora est l’instrument des griots mandingues.",
+    "source": "Wikipédia « Kora »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0024",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "culture-et-patrimoine",
+    "question": "Quel artiste guinéen a fait connaître la chanson « Yéké Yéké » dans le monde ?",
+    "choix": [
+      "Sékouba Bambino",
+      "Mory Kanté",
+      "Salif Keïta",
+      "Youssou N’Dour"
+    ],
+    "bonneReponse": 1,
+    "indice": "Il était surnommé le « griot électrique ».",
+    "commentaire": "Mory Kanté a connu un succès mondial avec « Yéké Yéké » à la fin des années 1980.",
+    "savaisTu": "Mory Kanté était aussi un grand joueur de kora.",
+    "source": "Wikipédia « Mory Kanté »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0025",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "sport",
+    "question": "Comment surnomme-t-on l’équipe nationale de football de Guinée ?",
+    "choix": [
+      "Le Syli national",
+      "Les Lions indomptables",
+      "Les Éléphants",
+      "Les Super Eagles"
+    ],
+    "bonneReponse": 0,
+    "indice": "Le surnom désigne un grand animal.",
+    "commentaire": "L’équipe nationale s’appelle le Syli national.",
+    "savaisTu": "« Syli » signifie « éléphant » en soussou.",
+    "source": "Fédération guinéenne de football",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0026",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "sport",
+    "question": "Comment s’appelle le grand stade historique de Conakry ?",
+    "choix": [
+      "Le stade Félix-Houphouët-Boigny",
+      "Le stade Léopold-Sédar-Senghor",
+      "Le stade Modibo-Keïta",
+      "Le stade du 28-Septembre"
+    ],
+    "bonneReponse": 3,
+    "indice": "Son nom rappelle une date de 1958.",
+    "commentaire": "Le stade du 28-Septembre est le grand stade historique de Conakry.",
+    "savaisTu": "Son nom rappelle le référendum du 28 septembre 1958.",
+    "source": "Wikipédia « Stade du 28-Septembre »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0027",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "culture-et-patrimoine",
+    "question": "Qu’est-ce que le fonio ?",
+    "choix": [
+      "Un fruit tropical",
+      "Un poisson de mer",
+      "Une épice",
+      "Une petite céréale cultivée en Afrique de l’Ouest"
+    ],
+    "bonneReponse": 3,
+    "indice": "On le cuisine comme le riz ou le couscous.",
+    "commentaire": "Le fonio est une céréale aux grains très fins.",
+    "savaisTu": "Le fonio est l’une des plus anciennes céréales cultivées en Afrique de l’Ouest.",
+    "source": "FAO « Fonio »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0028",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "economie-et-institutions",
+    "question": "Quelle ville abrite le principal port de commerce de la Guinée ?",
+    "choix": [
+      "Kankan",
+      "Conakry",
+      "Labé",
+      "Siguiri"
+    ],
+    "bonneReponse": 1,
+    "indice": "C’est aussi la capitale.",
+    "commentaire": "Le Port autonome de Conakry est le premier port de commerce du pays.",
+    "savaisTu": "Le port de Kamsar, lui, sert surtout à exporter la bauxite.",
+    "source": "Port autonome de Conakry",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0029",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "geographie",
+    "question": "Quel archipel se trouve au large de Conakry ?",
+    "choix": [
+      "Les îles du Cap-Vert",
+      "L’archipel des Bijagos",
+      "Les îles Canaries",
+      "Les îles de Loos"
+    ],
+    "bonneReponse": 3,
+    "indice": "On s’y rend en bateau depuis Conakry.",
+    "commentaire": "Les îles de Loos sont situées à quelques kilomètres de Conakry.",
+    "savaisTu": "Les îles Kassa, Roume et Fotoba font partie de l’archipel.",
+    "source": "Wikipédia « Îles de Loos »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0030",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "culture-et-patrimoine",
+    "question": "Quelle langue nationale est la plus parlée en Basse-Guinée ?",
+    "choix": [
+      "Le pular",
+      "Le maninka",
+      "Le soussou",
+      "Le kissi"
+    ],
+    "bonneReponse": 2,
+    "indice": "C’est aussi la langue la plus courante à Conakry.",
+    "commentaire": "Le soussou est la grande langue de la Basse-Guinée.",
+    "savaisTu": "Beaucoup d’habitants de Conakry parlent soussou au quotidien.",
+    "source": "Wikipédia « Soussou (langue) »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0031",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "culture-et-patrimoine",
+    "question": "Quelle langue nationale est la plus parlée en Moyenne-Guinée ?",
+    "choix": [
+      "Le pular",
+      "Le soussou",
+      "Le maninka",
+      "Le kpelle"
+    ],
+    "bonneReponse": 0,
+    "indice": "C’est la langue des Peuls.",
+    "commentaire": "Le pular est la grande langue du Fouta Djallon.",
+    "savaisTu": "Le pular est aussi parlé dans de nombreux pays d’Afrique de l’Ouest.",
+    "source": "Wikipédia « Pular »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0032",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "culture-et-patrimoine",
+    "question": "Quelle langue nationale est la plus parlée en Haute-Guinée ?",
+    "choix": [
+      "Le maninka",
+      "Le soussou",
+      "Le pular",
+      "Le toma"
+    ],
+    "bonneReponse": 0,
+    "indice": "C’est une langue mandingue.",
+    "commentaire": "Le maninka (malinké) est la grande langue de la Haute-Guinée.",
+    "savaisTu": "Le maninka est proche du bambara parlé au Mali.",
+    "source": "Wikipédia « Malinké (langue) »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0033",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "culture-et-patrimoine",
+    "question": "Laquelle de ces langues est parlée en Guinée forestière ?",
+    "choix": [
+      "Le wolof",
+      "Le haoussa",
+      "Le swahili",
+      "Le kissi"
+    ],
+    "bonneReponse": 3,
+    "indice": "C’est le nom d’un peuple de la région de Guéckédou.",
+    "commentaire": "Le kissi est l’une des langues de Guinée forestière, avec le kpelle et le toma.",
+    "savaisTu": "La Guinée forestière est la région la plus diverse en langues.",
+    "source": "Wikipédia « Langues en Guinée »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0034",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "histoire",
+    "question": "Quelle date est célébrée chaque année comme fête de l’indépendance ?",
+    "choix": [
+      "Le 28 septembre",
+      "Le 1er janvier",
+      "Le 2 octobre",
+      "Le 3 avril"
+    ],
+    "bonneReponse": 2,
+    "indice": "Elle arrive quelques jours après le référendum de 1958.",
+    "commentaire": "La Guinée célèbre son indépendance le 2 octobre.",
+    "savaisTu": "L’indépendance a été proclamée le 2 octobre 1958.",
+    "source": "Wikipédia « Guinée »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0035",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "histoire",
+    "question": "Quel chef a résisté à la conquête coloniale française à la fin du XIXe siècle ?",
+    "choix": [
+      "Lansana Conté",
+      "Mory Kanté",
+      "Samory Touré",
+      "Camara Laye"
+    ],
+    "bonneReponse": 2,
+    "indice": "Il fut capturé par les Français en 1898.",
+    "commentaire": "Samory Touré a combattu l’armée française pendant près de vingt ans.",
+    "savaisTu": "Il a fondé l’empire du Wassoulou.",
+    "source": "Wikipédia « Samory Touré »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0036",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "culture-et-patrimoine",
+    "question": "Quel écrivain guinéen a écrit le roman « L’Enfant noir » ?",
+    "choix": [
+      "Tierno Monénembo",
+      "Ahmadou Kourouma",
+      "Camara Laye",
+      "Williams Sassine"
+    ],
+    "bonneReponse": 2,
+    "indice": "Le roman raconte son enfance à Kouroussa.",
+    "commentaire": "Camara Laye a publié « L’Enfant noir » en 1953.",
+    "savaisTu": "Le roman est inspiré de son enfance en Haute-Guinée.",
+    "source": "Wikipédia « L’Enfant noir »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0037",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "geographie",
+    "question": "Lequel de ces pays n’a PAS de frontière avec la Guinée ?",
+    "choix": [
+      "Le Mali",
+      "Le Liberia",
+      "La Sierra Leone",
+      "Le Ghana"
+    ],
+    "bonneReponse": 3,
+    "indice": "Ce pays se trouve plus à l’est, après la Côte d’Ivoire.",
+    "commentaire": "Le Ghana n’est pas un voisin de la Guinée.",
+    "savaisTu": "Les voisins sont la Guinée-Bissau, le Sénégal, le Mali, la Côte d’Ivoire, le Liberia et la Sierra Leone.",
+    "source": "Wikipédia « Guinée »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0038",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "geographie",
+    "question": "Quelle région naturelle est la plus humide et la plus boisée ?",
+    "choix": [
+      "La Haute-Guinée",
+      "La Guinée forestière",
+      "La Moyenne-Guinée",
+      "La Basse-Guinée"
+    ],
+    "bonneReponse": 1,
+    "indice": "Son nom le dit.",
+    "commentaire": "La Guinée forestière reçoit de fortes pluies et garde de grandes forêts.",
+    "savaisTu": "Cette région abrite une faune riche, dont des chimpanzés.",
+    "source": "Wikipédia « Guinée forestière »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0039",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "geographie",
+    "question": "Combien de grandes saisons connaît la Guinée ?",
+    "choix": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "bonneReponse": 0,
+    "indice": "L’une est sèche, l’autre est pluvieuse.",
+    "commentaire": "La Guinée connaît une saison sèche et une saison des pluies.",
+    "savaisTu": "Conakry est l’une des villes les plus pluvieuses d’Afrique de l’Ouest.",
+    "source": "Wikipédia « Climat de la Guinée »",
+    "statut": "a-valider",
+    "valideePar": ""
+  },
+  {
+    "id": "QGN-0040",
+    "niveau": "curieux",
+    "domaine": "guinee",
+    "theme": "geographie",
+    "question": "Quel mont domine la préfecture de Dubréka, près de Conakry ?",
+    "choix": [
+      "Le mont Kakoulima",
+      "Le mont Nimba",
+      "Le mont Cameroun",
+      "Le mont Kenya"
+    ],
+    "bonneReponse": 0,
+    "indice": "Son nom commence par K.",
+    "commentaire": "Le mont Kakoulima se trouve dans la préfecture de Dubréka.",
+    "savaisTu": "Il est visible depuis certains quartiers de Conakry.",
+    "source": "Wikipédia « Mont Kakoulima »",
+    "statut": "a-valider",
+    "valideePar": ""
+  }
+]
